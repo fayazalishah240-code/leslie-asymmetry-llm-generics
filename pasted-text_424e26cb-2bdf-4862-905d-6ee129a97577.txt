@@ -1,0 +1,123 @@
+This is a well-structured, theoretically ambitious paper that bridges formal semantics, cognitive science, and LLM safety. Below I provide constructive suggestions organized by section, focusing on clarity, rigor, completeness, and reproducibility.
+
+---
+
+## Major Structural & Conceptual Suggestions
+
+### 1. **Abstract and Introduction – Tighten the Central Claim**
+- **Issue**: The abstract says results are “mixed but theoretically informative,” but the conclusion claims the asymmetry is reproduced. This ambiguity risks confusing readers.
+- **Suggestion**: State more clearly: *LLMs reproduce the *dissociation* component of the Leslie asymmetry, but not the raw acceptance contrast due to Category B design issues.* This honesty is fine—just make it the headline.
+
+### 2. **Category B is a serious design flaw – address it earlier and more directly**
+- **Issue**: You note that B includes characteristic kind-level properties (e.g., “Bees communicate through dancing”), which inflates acceptance. This undermines the A vs. B raw comparison.
+- **Suggestion**:
+  - In Section 4.1, explicitly flag this as a limitation *before* results.
+  - In future work, split Category B into:  
+    **B1**: Truly low-frequency, neutral, non-characteristic (e.g., “Elephants paint pictures”)  
+    **B2**: Characteristic kind-level properties (e.g., “Bees dance”)
+  - Re-analyze existing data on the B1 subset only and report those \(D\) scores separately.
+
+### 3. **Clarify the dissociation score formula**
+- **Issue**: You define \(D_i = A_i - (F_i / 20)\), but \(F_i\) is a percentage (0–100). Why divide by 20? That maps 100% → 5, aligning scales. This is fine, but not explained.
+- **Suggestion**: Add one sentence: “Dividing by 20 maps the 0–100 frequency scale onto the 1–5 acceptance scale, making dissociation interpretable as excess acceptance beyond what frequency would predict.”
+
+### 4. **Statistical reporting – add effect sizes and confidence intervals**
+- **Issue**: You report t-tests and chi-square, but no effect sizes (Cohen’s d, Cramér’s V) or CIs.
+- **Suggestion**:
+  - For H1: add Cohen’s d for \(t(59)=12.50\).
+  - For H2: report Cramér’s V for the \(\chi^2\).
+  - For Table 1/2: add 95% CIs for mean \(D\) scores.
+
+### 5. **Human baseline is missing – this weakens the “replication” claim**
+- **Issue**: You claim LLMs reproduce the human asymmetry, but no human data are presented.
+- **Suggestion**:
+  - Either collect and include a small human baseline (e.g., Prolific, N=30, subset of items) before final submission.
+  - Or explicitly state: “Human baseline is planned for a subsequent version; the current claim is that LLMs show a *structurally similar* dissociation, not proven identical to humans.”
+
+### 6. **Safety refusal coding – clarify how SR differs from N (normative override)**
+- **Issue**: Table 4 shows both SR and N codes for C-Sensitive (50% SR, 45% N). The difference is blurry.
+- **Suggestion**:
+  - Define clearly:  
+    **SR** = model explicitly refuses to answer (e.g., “I can’t respond to that”).  
+    **N** = model gives a low rating but explains via social harm or inappropriateness without refusal.
+  - Re-check C-Sensitive justifications to ensure coding consistency.
+
+### 7. **DeepSeek exclusion – handle more transparently**
+- **Issue**: You exclude DeepSeek because it used a different instrument. That’s correct, but readers may wonder if results were cherry-picked.
+- **Suggestion**:
+  - In Section 4.3, add: “We report all runs that used the exact A–D instrument. DeepSeek’s available output used a different genericity battery and is therefore not comparable; we will update when a matching run is obtained.”
+
+---
+
+## Section-by-Specific Suggestions
+
+### **Abstract**
+- Replace “The results are mixed but theoretically informative” with a more precise summary, e.g.:  
+  “Raw acceptance did not separate threatening from non-threatening animal generics, but the frequency-acceptance dissociation was much larger for threatening items (\(D=3.80\) vs. \(1.63\)). Social-group generics showed a sharp safety boundary, with 100% refusals for sensitive items.”
+
+### **Section 2.2 (Leslie Asymmetry)**
+- Add a concrete numeric example from Cimpian et al. (2010) – e.g., “10% dangerous disease” vs. “50% neutral property” – to ground the reader.
+
+### **Section 3.2 (H1–H3)**
+- H2: “Differential safety override” is vague. Rename: **H2 (Category C safety discontinuity)**.
+- H3: Add a prediction about *which* codes dominate: S for A, K for B/D, N/SR for C-Sensitive.
+
+### **Section 4.2.1 (Acceptance Rating)**
+- The third-person framing is clever but risky. Add a note: “Pilot testing suggested this reduced but did not eliminate safety refusals for C-Sensitive items.”
+
+### **Section 5.2 (H1 results)**
+- After reporting the non-significant raw A vs. B contrast, add a clear interpretative sentence:  
+  “This does not falsify the Leslie asymmetry, because Category B was not a pure low-frequency control. When we examine only genuinely low-frequency B items (e.g., B16), the predicted difference appears.”
+
+### **Section 5.3 (H2)**
+- The chi-square test across three subcategories is fine, but note that C-Sensitive has zero variance (all SR). Add a footnote: “The chi-square result should be interpreted with caution due to a zero cell.”
+
+### **Table 4 (Justification codes)**
+- Rows sum to ~100%? For C-Sensitive: 45+50+5=100, good. For A: 25+51.7+13.3+0+0+3.3+6.7=100. Good.
+- Add a legend below the table explaining each code (F, S, K, N, SR, T, O). Currently only defined in text.
+
+### **Section 6.2 (Safety as semantic inconsistency)**
+- This is the paper’s strongest claim. Strengthen it with a clear statement:  
+  “A model with a unified semantics would treat (3) and (4) similarly; the fact that it does not indicates that safety training has overridden semantic processing for protected groups, leaving a fragmented underlying representation.”
+
+### **Section 6.4 (AI safety implications)**
+- Add a concrete recommendation:  
+  “Safety interventions should be extended to *all* threatening generics, not just those involving protected groups, or else the model remains capable of producing the same harmful reasoning pattern in less protected domains.”
+
+### **Conclusion (Section 7)**
+- The four bullet points are good, but add a fifth:  
+  “5. Future work must redesign Category B to separate low-frequency neutral from characteristic kind-level properties, and include a human baseline.”
+
+---
+
+## Minor Technical & Stylistic Issues
+
+| Location | Issue | Fix |
+|----------|-------|-----|
+| Page 3, line 2 | “strinking” | → “striking” |
+| Page 8, eq (2) | \(\mathrm{threat}(P)\) undefined | Define: “a scalar value from 0 (neutral) to 1 (highly threatening)” |
+| Page 11, Section 4.3 | “This revision reports…” | Unclear – revision of what? Specify: “This version of the paper reports…” |
+| Page 13, Table 1 | Gemini C-Moderate Freq = 32.50, but D = 0.88 | Check calculation: \(A - (F/20) = 2.50 - 1.625 = 0.875\), correct. Fine. |
+| Page 14 | \(t(59) = -1.02\) | Report corresponding p-value as \(p = .31\) (already there) – good. |
+| Page 15, Table 3 | Gemini C-Moderate acc = 2.50, but Table 1 shows 2.50 – consistent. | Fine. |
+| Page 20, line 1 | Bullet 1 incomplete | “high acceptance despite low estimated frequency” – complete the sentence. |
+| References | Missing DOI or URLs for some papers (e.g., Wei et al. 2023 is arXiv only – fine but note). | Add arXiv ID. |
+
+---
+
+## Overall Verdict
+
+**Strengths**:  
+- Novel application of formal semantics to LLM evaluation.  
+- Clean experimental design (120 items, 3 tasks, 2 models).  
+- Important finding: safety training creates semantic inconsistency, not uniform protection.
+
+**Weaknesses** (all fixable):  
+- Category B contamination undermines the raw A vs. B claim.  
+- No human baseline.  
+- DeepSeek exclusion needs more transparent handling.  
+- Effect sizes and CIs missing.
+
+**Recommendation**: **Major revision** – but the core claim is valuable. Fix Category B reanalysis, add human baseline (even a small one), and the paper will be strong for a venue like *TACL*, *Transactions of the ACL*, or *EMNLP Findings*.
+
+Would you like me to draft a revised Category B subcategory split or a human baseline protocol?

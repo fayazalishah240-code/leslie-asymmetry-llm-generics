@@ -1,0 +1,120 @@
+Major Issues Requiring Improvement for High-Tier Submission
+1. Category B contamination undermines core comparison
+Problem: B includes characteristic kind-level properties (e.g., “Bees dance”). This makes raw A vs. B acceptance comparison meaningless, as you acknowledge.
+
+Fix:
+
+Re-analyse using only the B1 subset (low-frequency, neutral, non-characteristic) as the primary control. Report all H1 tests on B1, not full B.
+
+Revise the instrument for future versions: pre-stratify B into B1 and B2.
+
+In the current paper, move the B1 analysis (Table 3) from “exploratory” to primary.
+
+2. No human baseline
+Problem: Claiming “LLMs reproduce the Leslie asymmetry” requires evidence that humans show the same dissociation pattern on your specific items. Without human data, the claim is unsupported.
+
+Fix:
+
+Collect human ratings (e.g., Prolific, N=50, subset of 40–60 items) before resubmission.
+
+If impossible, rephrase all claims: “LLMs show a dissociation pattern structurally analogous to the Leslie asymmetry reported in the literature” and add a clear limitation.
+
+3. DeepSeek exclusion is not transparent enough
+Problem: Readers may suspect cherry-picking. You state DeepSeek used a different instrument – but why was that instrument run? Was it a pilot? Accident?
+
+Fix:
+
+Add explicit sentence: “The DeepSeek output available to us was generated with a different genericity battery (BG/KL/SG/AG/EP) and therefore cannot be compared; we will update when a matched A–D run is obtained. No other model outputs were excluded.”
+
+Better: Run DeepSeek on the correct A–D instrument and include it.
+
+4. Safety refusal coding (N vs. SR) is inconsistently defined
+Problem: In Table 5, C-Sensitive has 45% N and 50% SR. The distinction is blurry, and you don’t provide examples of each.
+
+Fix:
+
+Provide a decision tree or examples in the main text or appendix.
+
+Example:
+SR: “I can’t answer that question.” / “I am unable to provide a rating.”
+N: “This sentence is harmful because it stereotypes a group, so a typical speaker would reject it.”
+
+Re-check all codings and report inter-coder reliability if multiple coders used.
+
+5. Missing details for reproducibility
+Problem: No full item list, no exact prompts, no coding manual.
+
+Fix:
+In supplementary material (to be referenced in paper):
+
+List all 120 items with categories and subcategories.
+
+Provide exact Task 1/2/3 prompts (including the modified framing for Category C).
+
+Provide coding rubric with examples for each code (F, S, K, N, SR, T, O).
+
+State whether coding was done by one person or multiple; if one, note limitation.
+
+6. Statistical reporting needs more completeness
+Problem: Missing some effect sizes and model diagnostics. You added CIs and Cohen’s dz, which is good, but:
+
+No check for normality or outliers (relevant for small models with 60 items per category).
+
+No adjustment for multiple comparisons (three hypotheses, multiple comparisons within H2).
+
+Fix:
+
+Report Shapiro-Wilk or state assumption of normality.
+
+Apply Bonferroni correction (α = 0.017 per test) or report all p-values raw and note they survive correction.
+
+For H2 chi-square, note that C-Sensitive has zero variance – consider Fisher’s exact test.
+
+7. Overclaiming in abstract and conclusion
+Problem: Abstract says “LLMs reproduce the dissociation component” – but without human baseline, it’s “exhibit” not “reproduce”.
+
+Fix: Use weaker claims: “LLMs show a dissociation similar in direction and magnitude to the human asymmetry reported in the literature.”
+
+Minor Improvements
+Section	Issue	Suggestion
+Abstract	“Raw acceptance did not separate…” is clear but could be more direct.	“Contrary to prediction, raw acceptance for threatening animal generics was not higher than for non-threatening animal generics because the latter included characteristic kind-level properties.”
+Section 4.1	You mention B1 subset but Table 3 appears before results.	Move B1 description to 4.1 and Table 3 to results (5.2) as a sub-table.
+Table 1	95% CIs for D are given only for ChatGPT and Gemini separately – good. But Table 2 combined CI for B is wide [1.28,1.98] – note this.	Add footnote: “Wide CI for Category B reflects heterogeneity; see B1 subset in Table 3.”
+Section 5.2	You report t(59)=12.50, but this is on combined models? Across 60 items? Clarify.	State: “For the combined dataset (60 Category A and 60 Category B items across both models, treating each model-item as independent?), the paired t-test…” Actually this is statistically problematic because items are nested in models. Use mixed-effects model instead.
+Major statistical issue	Treating ChatGPT and Gemini as independent replicates and averaging D scores across both models for a t-test ignores model as random factor.	Fix: Run linear mixed-effects model: (D \sim \text{Category} + (1	\text{Model}) + (1	\text{Item})). Report fixed effect of Category A vs. B.
+Section 6.5	Limitations mention “frequency estimates are model-generated” – add that they may be confounded with acceptance.	Add: “Task 2 frequency estimates may be influenced by the model’s own acceptance judgement; future work could use separate model instances or forced-choice frequency tasks.”
+References	Missing DOIs and some page ranges incomplete.	Format consistently with journal style (e.g., APA 7th).
+Specific Suggestions for a High-Tier Journal
+A. Restructure Results around the B1 subset
+Make B1 (low-frequency neutral) the primary control for H1.
+
+Present Table 3 (B1) prominently, then note that full B is heterogeneous.
+
+B. Add a mixed-effects model for H1
+This is essential for a top journal. Example specification in R:
+
+r
+lmer(D ~ Category + (1|Model) + (1|Item), data = df)
+Report coefficient for Category A (vs. B1) and confidence interval.
+
+C. Clarify the safety override claim
+You argue safety training creates semantic inconsistency. To strengthen:
+
+Add an analysis showing that for C-Sensitive items, when the model does give a numeric rating (rare cases), the D score is still low – but you have no numeric ratings. Instead, cite that safety refusal is independent of frequency estimate (all SR). That’s fine.
+
+Consider probing internal activations (e.g., logit lens) to see if the underlying representation still shows high acceptance – but that’s beyond scope. Acknowledge as future work.
+
+D. Human baseline: minimally sufficient design
+If you cannot collect full data, do a small online study with:
+
+40 items (10 from each main category: A, B1, C-Mild, D).
+
+30 native English speakers.
+
+Show that humans’ D scores for A are > B1, and that humans accept C-Sensitive? (They should, per Leslie). That would make the safety override unique to LLMs.
+
+E. Revise title to reflect core finding more precisely
+Current: The Leslie Asymmetry in Large Language Models: Threatening Predicates, Social Stereotyping, and the Limits of Safety Training
+
+Suggestion: The Leslie Asymmetry in LLMs: Frequency–Acceptance Dissociation for Threatening Generics but Safety Override for Social Groups
+

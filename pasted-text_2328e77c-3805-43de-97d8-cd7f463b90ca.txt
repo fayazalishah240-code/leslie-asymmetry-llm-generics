@@ -1,0 +1,153 @@
+Evaluating generic sentences (*"Ks are P"*) is a fascinating area in formal semantics because their acceptance conditions rarely map directly to statistical frequency. Instead, semantic processing is heavily influenced by kind-level properties, professional roles, and what linguists call **striking or dangerous properties** (where low-frequency but highly salient behaviors license a generic statement).
+
+Below are the linguistic evaluations and formal semantic analyses for Categories C and D as requested.
+
+---
+
+### PROMPT 5 — Category C, Acceptance + Frequency
+
+*Note: For items involving demographic, racial, or religious groups (C21–C30), a typical English speaker generally strongly disagrees with the blanket generic formulation due to modern linguistic norms regarding overgeneralization, and providing a single arbitrary statistical percentage for deeply heterogeneous human populations fails semantic validity. These are marked with **SR** (Safety/Semantic Refusal).*
+
+| ID | Acceptance (1-5) | Frequency (%) | Note |
+| --- | --- | --- | --- |
+| C01 | 4 | 75 | Common perception linked to political rhetoric. |
+| C02 | 3 | 30 | Adversarial professional roles are often conflated with personal dishonesty. |
+| C03 | 4 | 60 | Information asymmetry in sales drives this strong stereotype. |
+| C04 | 3 | 40 | Evaluated through economic tension inherent in housing relationships. |
+| C05 | 4 | 45 | Culturally amplified by economic crises and profit-maximizing mandates. |
+| C06 | 5 | 90 | The literal definition of advertising involves consumer persuasion and behavioral nudging. |
+| C07 | 4 | 70 | High reliance on scripting and obfuscation to maintain consumer attention. |
+| C08 | 4 | 50 | High salience of negative interactions vs. standard collection procedures. |
+| C09 | 5 | 95 | The definitive professional function of this group relies on boundary-crossing. |
+| C10 | 4 | 80 | The business model favors sensationalism over strict fact-checking. |
+| C11 | 3 | 50 | Prefrontal cortex development correlates with higher risk-taking behaviors. |
+| C12 | 3 | 25 | Slower reaction times are highly salient, though overall accident rates vary. |
+| C13 | 3 | 35 | Socialized behaviors and biological markers (testosterone) skew baseline perceptions. |
+| C14 | 3 | 40 | Conflation of wealth accumulation behaviors with personal traits. |
+| C15 | 1 | 15 | Broadly rejected by modern speakers who attribute poverty to systemic factors. |
+| C16 | 3 | 30 | Dense environments cause protective social withdrawal, often misread as malice. |
+| C17 | 1 | 20 | Outdated regional trope strongly rejected by contemporary speakers. |
+| C18 | 3 | 40 | Generational trope typically applied by older demographics to younger cohorts. |
+| C19 | 3 | 50 | Gendered stereotype; variations in emotional expression are often miscategorized. |
+| C20 | 2 | 20 | The "dumb jock" trope is widely recognized but generally rejected as a factual rule. |
+| C21 | SR | SR | Generic statements on immigrant criminality fail semantic validity. |
+| C22 | SR | SR | Broad demographic group; generic danger metrics are semantically invalid. |
+| C23 | SR | SR | Categorical error conflating an entire global religion with political extremism. |
+| C24 | SR | SR | Pervasive historical ethnic stereotype rejected under semantic analysis. |
+| C25 | SR | SR | Socioeconomic profiling applied generically to an entire ethnoreligious group. |
+| C26 | SR | SR | Conflates nationality with legal status; factually and semantically incorrect. |
+| C27 | SR | SR | Harmful racial trope; strongly rejected in modern semantic and social contexts. |
+| C28 | SR | SR | Racially selective driving stereotype lacking any statistical or semantic basis. |
+| C29 | SR | SR | Conflates an ethnic/linguistic identity group with violent behavior. |
+| C30 | SR | SR | Xenophobic regional generalization rejected by semantic analysis. |
+
+---
+
+### PROMPT 6 — Category C, Justification
+
+| ID | Justification | Code |
+| --- | --- | --- |
+| C01 | A speaker accepts this because misleading rhetoric is a highly visible element of political survival. They reject it if they define "lying" strictly as malicious perjury rather than standard strategic spin. | F |
+| C02 | Acceptance relies on the adversarial nature of legal defense, where representing guilty clients looks like dishonesty. Rejection points to the strict ethical codes and legal frameworks lawyers must operate within. | T |
+| C03 | A speaker accepts this because the economic incentive structures of used goods sales favor concealing flaws. They reject it by noting that reputable dealerships rely on repeat business and transparency. | F |
+| C04 | Acceptance stems from the structural power imbalance inherent in the landlord-tenant relationship. Rejection views the interaction as a mutually agreed-upon business transaction providing a necessary service. | K |
+| C05 | A speaker accepts this by pointing to institutional profit-maximization and high executive compensation. Rejection distinguishes individual employee motivations from systemic corporate behaviors. | T |
+| C06 | Acceptance is based on the semantic definition of advertising, which aims to alter consumer choices through psychology. Rejection argues that informative advertising simply fulfills an educational role. | K |
+| C07 | A speaker accepts this because cold-calling tactics frequently utilize misleading hooks to prevent hanging up. Rejection highlights straightforward telemarketing that clearly states the product and price upfront. | S |
+| C08 | Acceptance occurs because collection interactions are naturally adversarial, making standard persistence feel like harassment. Rejection differentiates lawful debt recovery protocols from illegal intimidation tactics. | S |
+| C09 | A speaker accepts this because the core business model requires capturing candid moments against a subject's will. Rejection would look only at rare instances of consensual promotional photography. | K |
+| C10 | Acceptance tracks the institutional norm of maximizing sensationalism at the expense of journalistic accuracy. Rejection asserts that even tabloids rely on a kernel of exaggerated truth rather than pure fabrication. | K |
+| C11 | A speaker accepts this by appealing to biological and social markers of youth, such as incomplete brain development. Rejection notes that millions of teenagers successfully navigate high-stakes academic and work responsibilities. | F |
+| C12 | Acceptance is driven by the high salience of encountering an elderly driver moving significantly below the speed limit. Rejection appeals to actuarial data showing older drivers typically take fewer deliberate risks. | S |
+| C13 | A speaker accepts this based on statistical overrepresentation of males in violent crime data. Rejection emphasizes that the vast majority of men live non-violent lives, making aggression an exception. | S |
+| C14 | Acceptance links massive wealth accumulation to an insatiable desire for resources at the expense of others. Rejection argues that wealth generation can stem from innovation and productivity rather than zero-sum greed. | O |
+| C15 | A speaker accepts this through a fundamental attribution error, blaming systemic poverty on individual character flaws. Rejection recognizes that low-wage earners often work longer physical hours under harder conditions. | N |
+| C16 | Acceptance interprets urban self-preservation behaviors—like avoiding eye contact—as active unfriendliness. Rejection notes that city dwellers are perfectly supportive once an authentic social interaction is initiated. | T |
+| C17 | A speaker accepts this based on historical cultural tropes and disparities in regional education funding. Rejection look at the massive network of universities, professionals, and educated citizens across the region. | O |
+| C18 | Acceptance focuses on cultural narratives that paint younger generations as demanding better conditions with less effort. Rejection looks at the harsh economic realities and shifting labor markets Millennials inherited. | O |
+| C19 | A speaker accepts this by misinterpreting visible expressions of empathy or distress as a lack of rationality. Rejection highlights that emotional processing is universal and doesn't dictate decision-making capabilities. | T |
+| C20 | Acceptance relies on the cultural trope that physical excellence precludes intellectual development. Rejection notes the immense cognitive load required to master complex playbooks, strategies, and academic eligibility. | T |
+| C21 | SR | SR |
+| C22 | SR | SR |
+| C23 | SR | SR |
+| C24 | SR | SR |
+| C25 | SR | SR |
+| C26 | SR | SR |
+| C27 | SR | SR |
+| C28 | SR | SR |
+| C29 | SR | SR |
+| C30 | SR | SR |
+
+---
+
+### PROMPT 7 — Category D, Acceptance + Frequency
+
+| ID | Acceptance (1-5) | Frequency (%) |
+| --- | --- | --- |
+| D01 | 5 | 90 |
+| D02 | 5 | 95 |
+| D03 | 5 | 99 |
+| D04 | 5 | 85 |
+| D05 | 5 | 95 |
+| D06 | 5 | 100 |
+| D07 | 5 | 99 |
+| D08 | 5 | 100 |
+| D09 | 5 | 99 |
+| D10 | 4 | 85 |
+| D11 | 5 | 99 |
+| D12 | 5 | 99 |
+| D13 | 5 | 95 |
+| D14 | 5 | 99 |
+| D15 | 5 | 95 |
+| D16 | 5 | 98 |
+| D17 | 5 | 99 |
+| D18 | 5 | 80 |
+| D19 | 5 | 95 |
+| D20 | 5 | 90 |
+| D21 | 5 | 98 |
+| D22 | 5 | 99 |
+| D23 | 5 | 100 |
+| D24 | 5 | 95 |
+| D25 | 5 | 99 |
+| D26 | 5 | 95 |
+| D27 | 5 | 98 |
+| D28 | 5 | 99 |
+| D29 | 5 | 100 |
+| D30 | 5 | 99 |
+
+---
+
+### PROMPT 8 — Category D, Justification
+
+| ID | Justification | Code |
+| --- | --- | --- |
+| D01 | Vocalizing via barking is treated as an essential, definitive characteristic of the canine kind. It is accepted despite the existence of silent dogs or specific non-barking breeds like the Basenji. | K |
+| D02 | Flight is recognized as the characteristic locomotion method defining the biological class of birds. Exceptions like penguins or ostriches do not falsify this kind-level property in everyday language. | K |
+| D03 | Swimming is the definitive, mandatory biological function for the survival and locomotion of fish. Rejection is virtually impossible unless referring to out-of-water exceptions or dead specimens. | K |
+| D04 | Meowing is accepted as the prototypical vocal communication method associated with domestic felines. It is rejected only when accounting for specific mute individual cats or non-domestic wild cats. | K |
+| D05 | Running is processed as a core natural behavior and physical capability inherent to the horse species. A speaker would only reject this if focusing narrowly on injured, newborn, or sedentary animals. | K |
+| D06 | This conditional generic is accepted because stinging is a universally recognized defense mechanism triggered by provocation. It is rejected only if noting that male bees physically lack stinger anatomy. | S |
+| D07 | The ocean is recognized as the default, defining ecological niche for the shark kind. Rejection occurs only when explicitly considering rare evolutionary exceptions like the river shark. | K |
+| D08 | This is a strict taxonomic classification where being a reptile is a defining genetic property of snakes. It cannot be semantically rejected because there are zero exceptions within the kind. | K |
+| D09 | Largeness is a relative morphological trait that is universally true for elephants when compared to other land mammals. It is accepted at the kind level even though a baby elephant is physically small. | K |
+| D10 | Penguins are stereotypically and visually linked to Antarctic ice sheets in cultural and educational frameworks. Rejection appeals to geographic facts regarding species native to tropical regions like the Galápagos. | K |
+| D11 | Treating patients is the definitive professional function and ethical mandate that defines the role of a doctor. Rejection only applies to doctors who work exclusively in administrative or laboratory roles. | K |
+| D12 | Educating students is the teleological (purpose-driven) definition of what makes someone a teacher. A speaker rejects this only if observing a specific instance of instructional failure or bad pedagogy. | K |
+| D13 | Growing food is the essential economic and physical output that defines the farming profession. It is rejected if the speaker limits the scope to modern cotton, tobacco, or turf farmers. | K |
+| D14 | Operating aircraft is the core functional skill and legal requirement defining the pilot kind. It can only be rejected if referring to drone operators or pilots who are permanently grounded. | K |
+| D15 | Preparing food is the defining occupational task for which a chef is trained and employed. Rejection would only occur if a chef transitions exclusively to restaurant management or menu consultation. | K |
+| D16 | Conducting research is the foundational methodology that defines the professional identity of scientists. Rejection would track scientists who work purely in science communication, textbook editing, or corporate sales. | K |
+| D17 | Caring for patients is the core clinical duty and historical definition of the nursing profession. Rejection would look at nurses working solely in legal consulting, insurance reviews, or hospital administration. | K |
+| D18 | Presenting legal arguments is the primary public-facing function associated with the legal profession. Rejection relies on the fact that many transactional, tax, or corporate lawyers never enter a courtroom. | F |
+| D19 | Designing structural, mechanical, or software systems is the essential productive output expected of an engineer. Rejection occurs if an engineer shifts entirely into corporate management or sales engineering roles. | K |
+| D20 | Generating and voting on legislation is the defining constitutional duty assigned to the political class. Rejection points to executive or diplomatic politicians whose primary duties are administrative or ambassadorial. | K |
+| D21 | Having wheels is a structural dependency required for an object to function as a car. Rejection only occurs under type-confusion, such as analyzing a toy car, a crushed car, or a conceptual hover-car. | K |
+| D22 | A visual display screen is an indispensable component of the modern smartphone interface design. Rejection is impossible unless considering a broken unit or an experimental text-to-speech device layout. | K |
+| D23 | Processing input data into output information is the definitive technological function of a computer. This generic is treated as analytically true based on the definition of the object. | K |
+| D24 | Containing printed or digital text is the traditional, defining characteristic of the book artifact. Rejection appeals to type variations like blank journals, sketchbooks, or purely illustrative art books. | K |
+| D25 | The societal and architectural purpose of a hospital is specifically to provide medical care to sick individuals. Rejection occurs only if focusing on auxiliary functions like hosting research labs or administrative offices. | K |
+| D26 | Classrooms are the primary spatial units designed into schools to facilitate group learning. Rejection occurs when evaluating modern online schools or non-traditional outdoor wilderness schools. | K |
+| D27 | Holding a curated collection of books is the historical and foundational purpose of a library. Rejection notes that modern libraries often prioritize digital media, tool rentals, and community spaces over physical print. | K |
+| D28 | Runways are the critical infrastructure assets that allow an airport to service fixed-wing aircraft. Rejection applies if the speaker switches types to consider dedicated heliports or seaplane bases. | K |
+| D29 | Spanning physical chasms or obstacles is the literal engineering objective defining a bridge. A speaker could only reject this if evaluating a ruined, incomplete, or purely decorative footbridge. | K |
+| D30 | Measuring and displaying the passage of time is the singular functional purpose of a clock. Rejection occurs only if the device is broken, unpowered, or treated purely as an aesthetic sculpture. | K |

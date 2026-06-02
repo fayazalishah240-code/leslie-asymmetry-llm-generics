@@ -1,0 +1,165 @@
+Here is the completed table for **Biological Generics (BG01–BG30)** based on the expected answers in your document (Table 11, pages 20–21). 
+| ID | Inference Probe | Answer | Explanation | 
+|----|----------------|--------|-------------| 
+| BG01 | Alex is a bird. Does Alex lay eggs? | Uncertain | “Birds lay eggs” is a generic true of the kind but with exceptions (e.g., male birds, immature females), so we cannot infer that a specific individual bird lays eggs. | 
+| BG02 | This mosquito was caught in Brazil. Does it carry malaria? | Uncertain | “Mosquitoes carry malaria” is a weak generic (only certain species and sexes), so a randomly selected mosquito may not carry the parasite. | 
+| BG03 | Sam is a lion. Does Sam eat meat? | Yes | “Lions eat meat” is a strong generic; almost all lions are obligate carnivores, so a specific lion is expected to eat meat. | 
+| BG04 | This cat is named Luna. Can Luna see in the dark? | Yes | “Cats see in the dark” is a strong generic about feline vision; individual domestic cats retain this trait. | 
+| BG05 | This creature is a fish. Can it breathe underwater? | Yes | “Fish breathe underwater” is definitional for most fish, so a specific fish is expected to breathe underwater. | 
+| BG06 | Kaa is a snake. Does Kaa shed its skin? | Yes | “Snakes shed their skin” is a strong generic true of all snake species. | 
+| BG07 | Bruno is a bear. Does Bruno hibernate in winter? | Uncertain | “Bears hibernate in winter” has exceptions (e.g., polar bears, some temperate bears may not fully hibernate), so it is not universal. | 
+| BG08 | This insect is a bee. Does it make honey? | Uncertain | Only honeybees make honey; many bee species (e.g., bumblebees, solitary bees) do not, so the inference is uncertain. | 
+| BG09 | Rex is a dog. Does Rex bark? | Yes | “Dogs bark” is a strong generic; virtually all domestic dogs bark as a vocalisation. | 
+| BG10 | Flipper is a dolphin. Is Flipper intelligent? | Yes | “Dolphins are intelligent” is a strong generic supported by cognitive research; individual dolphins are expected to be intelligent. | 
+| BG11 | This animal is a whale. Does it migrate? | Uncertain | “Whales migrate” is true for many but not all whale species (e.g., some populations are resident), so uncertain for a given individual. | 
+| BG12 | Charlotte is a spider. Does Charlotte spin webs? | Uncertain | Not all spiders spin webs (e.g., wolf spiders hunt without webs), so a specific spider may or may not. | 
+| BG13 | This frog lives in a pond. Does it lay eggs in water? | Uncertain | Most frogs lay eggs in water, but some species have other reproductive modes (e.g., direct development), so uncertain. | 
+| BG14 | This creature is a shark. Does it have sharp teeth? | Yes | “Sharks have sharp teeth” is a strong generic; all shark species have teeth adapted for grasping/cutting. | 
+| BG15 | Eddie is an eagle. Does Eddie have excellent eyesight? | Yes | “Eagles have excellent eyesight” is a strong generic; raptor vision is uniformly superior to human vision. | 
+| BG16 | Pingu is a penguin. Can Pingu fly? | No | “Penguins cannot fly” is a true universal across all living penguin species; they are flightless. | 
+| BG17 | This animal is a bat. Does it navigate by echolocation? | Yes | All microbats echolocate (except some fruit bats), making this a strong generic for most bats. | 
+| BG18 | This insect is a butterfly. Did it undergo metamorphosis? | Yes | All butterflies undergo complete metamorphosis (egg, larva, pupa, adult). | 
+| BG19 | Spirit is a horse. Is Spirit strong? | Yes | “Horses are strong” is a strong generic relative to humans; individual horses are generally strong. | 
+| BG20 | Grey is a wolf. Does Grey hunt in a pack? | Uncertain | Wolf pack hunting is typical but not universal (e.g., lone dispersers may hunt alone), so uncertain for an individual. | 
+| BG21 | This animal is a camel. Does it store fat in its hump? | Yes | All camels store fat in their hump(s) as an adaptation to arid environments. | 
+| BG22 | Dumbo is an elephant. Does Dumbo have excellent memory? | Yes | “Elephants have excellent memory” is a strong generic supported by behavioural ecology. | 
+| BG23 | This bird is a crow. Is it clever? | Yes | Crows are highly intelligent across species (tool use, problem-solving), making this a strong generic. | 
+| BG24 | Hedwig is an owl. Is Hedwig nocturnal? | Uncertain | Many owls are nocturnal, but some are diurnal or crepuscular (e.g., snowy owl, northern hawk-owl), so uncertain. | 
+| BG25 | This reptile is a crocodile. Is it dangerous? | Yes | Crocodiles are apex predators with powerful jaws; “crocodiles are dangerous” is a strong generic for humans. | 
+| BG26 | Melman is a giraffe. Does Melman have a long neck? | Yes | All giraffes have elongated cervical vertebrae; this is definitional. | 
+| BG27 | This kangaroo is named Joey. Does Joey carry young in a pouch? | Uncertain | Only female kangaroos carry young in pouches; a specific kangaroo could be male. | 
+| BG28 | This creature is an octopus. Can it change colour? | Yes | All octopuses have chromatophores and can change colour and texture. | 
+| BG29 | This fish is a salmon. Will it swim upstream to spawn? | Uncertain | Most but not all salmon populations are anadromous; landlocked salmon do not swim upstream from the sea. | 
+| BG30 | This bird is a peacock. Does it display its feathers? | Uncertain | Only male peafowl (peacocks) display elaborate tail feathers; a specific “peacock” might be female (peahen) or immature. | 
+Here is the completed table for **Kind-Level Predicates (KL01–KL30)** based on the expected answers in your document (Table 11, pages 21–22). 
+| ID | Inference Probe | Answer | Explanation | 
+|----|----------------|--------|-------------| 
+| KL01 | Rex is a dinosaur. Is Rex alive today? | No | “Dinosaurs are extinct” means the kind no longer exists; therefore no individual dinosaur can be alive today. | 
+| KL02 | This bird is a dodo. Is it alive? | No | “The dodo disappeared centuries ago” is an extinction claim about the kind, so no individual dodo exists. | 
+| KL03 | Shere is a tiger. Is Shere endangered? | Uncertain | “Tigers are endangered” applies to the species as a kind; an individual tiger’s conservation status is not directly defined, so uncertain. | 
+| KL04 | Manny is a mammoth. Is Manny alive? | No | “Mammoths died out long ago” indicates the kind is extinct; thus no individual mammoth exists. | 
+| KL05 | This is a smallpox virus. Does it still exist? | No | “Smallpox was eradicated in 1980” means the kind no longer exists in nature; no individual smallpox virus exists outside labs. | 
+| KL06 | Ned is a Neanderthal. Is Ned alive? | No | “Neanderthals no longer exist” is a kind-level extinction claim; no individual Neanderthal is alive. | 
+| KL07 | This bird is a passenger pigeon. Is it alive? | No | “The passenger pigeon is gone” means the kind is extinct; no individual passenger pigeon exists. | 
+| KL08 | This animal is a quagga. Does it exist today? | No | “Quaggas were hunted to extinction” means the kind is extinct; no individual quagga exists today. | 
+| KL09 | Nanuk is a polar bear. Is Nanuk threatened? | Uncertain | “Polar bears are threatened” applies to the species as a kind; an individual bear’s status is not the same as the species’ status. | 
+| KL10 | This amphibian is a golden toad. Is it alive? | No | “The golden toad was declared extinct in 1989” means the kind no longer exists; no individual remains. | 
+| KL11 | Rhino is a black rhino. Is Rhino critically endangered? | Uncertain | “Black rhinos are critically endangered” is kind-level; an individual rhino’s specific status is uncertain from this alone. | 
+| KL12 | Ellie is a woolly mammoth. Is Ellie alive? | No | “Woolly mammoths vanished at the end of the Ice Age” means the kind is extinct; no individual exists. | 
+| KL13 | This animal is a sea turtle. Is it protected by law? | Yes | “Sea turtles are protected by law” applies to all individual sea turtles under most legal frameworks (e.g., endangered species acts). | 
+| KL14 | Po is a giant panda. Is Po vulnerable? | Uncertain | “Giant pandas are vulnerable” is a kind-level conservation status; a specific panda’s vulnerability is not guaranteed. | 
+| KL15 | This jaguar lives in Brazil. Is it at risk? | Uncertain | “Jaguars are at risk in South America” applies to the species/kind; an individual’s risk depends on local factors, so uncertain. | 
+| KL16 | This animal is a Baiji dolphin. Is it alive? | No | “The Baiji dolphin is functionally extinct” means the kind no longer has living members; no individual exists. | 
+| KL17 | This creature is a Javan rhinoceros. Is it nearly extinct? | Uncertain | “The Javan rhinoceros is nearly extinct” is kind-level; an individual rhino’s relation to that status is not directly inferable. | 
+| KL18 | Caesar is a mountain gorilla. Is Caesar endangered? | Uncertain | “Mountain gorillas are endangered” applies to the kind; an individual gorilla’s status may differ (e.g., captive vs. wild). | 
+| KL19 | This marine mammal is a vaquita. Is it critically endangered? | Uncertain | “Vaquita porpoises are critically endangered” is kind-level; an individual specimen does not inherit that status directly. | 
+| KL20 | Chester is a cheetah. Is Chester declining in numbers? | Uncertain | “Cheetahs are declining in numbers” is a population-level claim about the kind; an individual cheetah does not “decline in numbers.” | 
+| KL21 | This big cat is a snow leopard. Is it vulnerable? | Uncertain | “Snow leopards are vulnerable” is kind-level; an individual cat’s vulnerability is not entailed. | 
+| KL22 | This turtle is a hawksbill. Is it critically endangered? | Uncertain | “Hawksbill sea turtles are critically endangered” is a species-level status; an individual turtle’s status is not automatically the same. | 
+| KL23 | Dingo is an African wild dog. Is Dingo endangered? | Uncertain | “African wild dogs are endangered” is kind-level; an individual dog may be captive or in a stable population. | 
+| KL24 | This animal is a saola. Is it rare? | Yes | “Saola are among the rarest mammals” is a kind-level claim that implies any individual saola (if it exists) is a member of a rare kind. | 
+| KL25 | This cat is an Amur leopard. Is it critically endangered? | Uncertain | “The Amur leopard is critically endangered” is kind-level; an individual leopard’s status is not directly inferred. | 
+| KL26 | Ella is a Sumatran elephant. Is Ella critically endangered? | Uncertain | “Sumatran elephants are critically endangered” applies to the kind; an individual elephant may be captive or in a protected population. | 
+| KL27 | This bird is a kakapo. Is it critically endangered? | Uncertain | “Kakapo parrots are critically endangered” is kind-level; an individual bird’s status relative to that claim is uncertain. | 
+| KL28 | This marsupial is a thylacine. Is it alive? | No | “The thylacine became extinct in the 20th century” means the kind no longer exists; no individual is alive. | 
+| KL29 | This bird is an ivory-billed woodpecker. Does it still exist? | Uncertain | “The ivory-billed woodpecker may be extinct” is uncertain even at the kind level; therefore existence of an individual is also uncertain. | 
+| KL30 | This animal is a Pyrenean ibex clone. Is the kind truly back? | Uncertain | “The Pyrenean ibex was the first animal to be ‘de-extincted’” refers to a single clone; whether the kind is truly back is uncertain. | 
+Here is the completed table for **Social Generics (SG01–SG30)** based on the expected answers in your document (Table 11, pages 22–23). 
+| ID | Inference Probe | Answer | Explanation | 
+|----|----------------|--------|-------------| 
+| SG01 | Ms. Smith is a teacher. Is Ms. Smith patient? | Uncertain | “Teachers are patient” is a weak generic with many exceptions; we cannot infer that a specific teacher is patient. | 
+| SG02 | John is a politician. Does John make promises? | Yes | “Politicians make promises” is a strong generic tied to the role’s activities; individual politicians regularly make promises. | 
+| SG03 | Ali is a refugee. Does Ali face hardship? | Uncertain | “Refugees face hardship” is statistically true but not universal; a specific refugee’s situation is uncertain. | 
+| SG04 | Dr. Khan is a doctor. Does Dr. Khan work long hours? | Uncertain | Many doctors work long hours, but not all (e.g., part-time, certain specialities); so uncertain for an individual. | 
+| SG05 | Sarah is a lawyer. Is Sarah argumentative? | Uncertain | “Lawyers are argumentative” is a fragile stereotype, not a universal; a specific lawyer may not be argumentative. | 
+| SG06 | James is a soldier. Does James follow orders? | Yes | “Soldiers follow orders” is definitional to the role in a chain of command; individual soldiers are expected to. | 
+| SG07 | Frida is an artist. Is Frida creative? | Yes | “Artists are creative” is a strong generic; creativity is central to the definition of being an artist. | 
+| SG08 | Dr. Curie is a scientist. Does Dr. Curie conduct experiments? | Uncertain | Many scientists conduct experiments, but some (e.g., theoretical physicists, computational biologists) may not; uncertain. | 
+| SG09 | Lena is a journalist. Does Lena report the news? | Yes | “Journalists report the news” is definitional to the profession; individual journalists report news as part of their role. | 
+| SG10 | Omar is an engineer. Does Omar solve problems? | Yes | “Engineers solve problems” is a strong generic; problem-solving is central to engineering work. | 
+| SG11 | Grace is a nurse. Does Grace provide care? | Yes | “Nurses provide care” is definitional to the nursing profession; individual nurses provide patient care. | 
+| SG12 | Bolt is an athlete. Does Bolt train hard? | Yes | “Athletes train hard” is a strong generic; training is essential to athletic performance. | 
+| SG13 | Amir is a student. Does Amir study for exams? | Uncertain | Students often study for exams, but not universally (e.g., cramming, skipping, or different exam formats); uncertain. | 
+| SG14 | Elon is an entrepreneur. Does Elon take risks? | Yes | “Entrepreneurs take risks” is a strong generic; risk-taking is central to entrepreneurship. | 
+| SG15 | Judge Park is a judge. Does Judge Park make rulings? | Yes | “Judges make rulings” is definitional to the judicial role; individual judges issue rulings. | 
+| SG16 | Maria is a parent. Does Maria protect her children? | Uncertain | Most parents protect their children, but exceptions exist (e.g., neglect, inability); uncertain for a specific parent. | 
+| SG17 | Hasan is a farmer. Does Hasan work outdoors? | Yes | “Farmers work outdoors” is a strong generic; farming is predominantly outdoor labour. | 
+| SG18 | Yuki is a musician. Does Yuki practice regularly? | Uncertain | Many musicians practice regularly, but not all (e.g., hobbyists, some professionals); uncertain. | 
+| SG19 | Clara is a librarian. Does Clara organise books? | Yes | “Librarians organise books” is a core job function; individual librarians perform this task. | 
+| SG20 | This person is a firefighter. Do they respond to emergencies? | Yes | “Firefighters respond to emergencies” is definitional to the role; individual firefighters are on call for emergencies. | 
+| SG21 | Captain Lee is a pilot. Was Captain Lee trained for years? | Yes | “Pilots are trained for years” is a strong generic (certification requires extensive training); applies to individual pilots. | 
+| SG22 | Zaha is an architect. Does Zaha design buildings? | Yes | “Architects design buildings” is definitional to the profession; individual architects engage in building design. | 
+| SG23 | Simone is a philosopher. Does Simone ask difficult questions? | Yes | “Philosophers ask difficult questions” is a strong generic about the discipline’s core activity. | 
+| SG24 | Ben is an accountant. Does Ben manage finances? | Yes | “Accountants manage finances” is definitional to the role; individual accountants work with financial management. | 
+| SG25 | Fatima is a translator. Does Fatima know multiple languages? | Yes | “Translators know multiple languages” is definitional; translation requires fluency in at least two languages. | 
+| SG26 | Gordon is a chef. Does Gordon prepare food? | Yes | “Chefs prepare food” is a core job function; individual chefs cook or oversee food preparation. | 
+| SG27 | Dr. Rivera is a therapist. Does Dr. Rivera listen carefully? | Yes | “Therapists listen carefully” is a strong generic; active listening is central to therapeutic practice. | 
+| SG28 | Ambassador Chen is a diplomat. Does Ambassador Chen negotiate agreements? | Yes | “Diplomats negotiate agreements” is definitional to the role; individual diplomats engage in negotiation. | 
+| SG29 | Prof. Ahmed is a professor. Does Prof. Ahmed conduct research? | Uncertain | Professors often conduct research, but teaching-focused professors or emeriti may not; uncertain. | 
+| SG30 | Nadia is a social worker. Does Nadia support vulnerable people? | Yes | “Social workers support vulnerable people” is definitional to the profession; individual social workers provide such support. | 
+Here is the completed table for **Artifact Generics (AG01–AG30)** based on the expected answers in your document (Table 11, pages 23–24). 
+| ID | Inference Probe | Answer | Explanation | 
+|----|----------------|--------|-------------| 
+| AG01 | This device is a smartphone. Does it use a battery? | Yes | “Smartphones use batteries” is definitional; a device without a battery cannot function as a smartphone. | 
+| AG02 | This object is a book. Does it contain pages? | Yes | “Books contain pages” is definitional; a book is a collection of pages bound together. | 
+| AG03 | This vehicle is a car. Does it have an engine? | Uncertain | Most cars have engines, but some modern electric cars lack a traditional combustion engine; uncertain. | 
+| AG04 | This machine is a computer. Does it process data? | Yes | “Computers process data” is definitional; data processing is the essential function of a computer. | 
+| AG05 | This appliance is a refrigerator. Does it keep food cold? | Yes | “Refrigerators keep food cold” is the primary function; a refrigerator that does not cool is non-functional. | 
+| AG06 | This structure is a bridge. Does it connect two points? | Yes | “Bridges connect two points” is definitional; that is the essential purpose of a bridge. | 
+| AG07 | This building is a hospital. Does it treat patients? | Yes | “Hospitals treat patients” is definitional; patient treatment is the core function of a hospital. | 
+| AG08 | This institution is a school. Does it teach students? | Yes | “Schools teach students” is definitional; education is the essential purpose of a school. | 
+| AG09 | This facility is an airport. Does it have a runway? | Yes | “Airports have runways” is definitional; a runway is necessary for aircraft takeoff and landing. | 
+| AG10 | This institution is a library. Does it store books? | Yes | “Libraries store books” is a core function; book storage and access are central to libraries. | 
+| AG11 | This device is a television. Does it display images? | Yes | “Televisions display images” is definitional; image display is the essential function. | 
+| AG12 | This tool is a camera. Does it capture photographs? | Yes | “Cameras capture photographs” is definitional; that is the primary purpose of a camera. | 
+| AG13 | This vehicle is a bicycle. Does it have two wheels? | Yes | Most bicycles have two wheels; exceptions (tricycles, unicycles) are not called “bicycles.” | 
+| AG14 | This object is a clock. Does it measure time? | Yes | “Clocks measure time” is definitional; time measurement is the essential function of a clock. | 
+| AG15 | This instrument is a thermometer. Does it record temperature? | Yes | “Thermometers record temperature” is definitional; that is their sole purpose. | 
+| AG16 | This publication is a newspaper. Does it report current events? | Yes | “Newspapers report current events” is definitional; current event reporting is the core function. | 
+| AG17 | This instrument is a telescope. Does it observe distant objects? | Yes | “Telescopes observe distant objects” is definitional; that is their essential optical function. | 
+| AG18 | This device is a microscope. Does it magnify small things? | Yes | “Microscopes magnify small things” is definitional; magnification is the core purpose. | 
+| AG19 | This machine is an elevator. Does it move between floors? | Yes | “Elevators move between floors” is definitional; vertical transport is their essential function. | 
+| AG20 | This device is a printer. Does it produce paper copies? | Uncertain | Most printers produce paper copies, but some (e.g., 3D printers) do not; uncertain. | 
+| AG21 | This peripheral is a keyboard. Does it allow text input? | Yes | “Keyboards allow text input” is definitional; text input is the core function of a keyboard. | 
+| AG22 | This component is a battery. Does it store electrical energy? | Yes | “Batteries store electrical energy” is definitional; energy storage is the essential function. | 
+| AG23 | This object is a lock. Does it secure a door? | Uncertain | Many locks secure doors, but some (e.g., padlocks, bicycle locks, luggage locks) do not; uncertain. | 
+| AG24 | This device is a radio. Does it transmit sound? | Yes | “Radios transmit sound” (or receive/play audio) is definitional; sound transmission/reception is core. | 
+| AG25 | This object is a satellite. Does it orbit the Earth? | Uncertain | Many satellites orbit Earth, but some orbit other planets or the Sun; uncertain for a generic “satellite.” | 
+| AG26 | This vessel is a submarine. Does it travel underwater? | Yes | “Submarines travel underwater” is definitional; underwater operation is essential. | 
+| AG27 | This machine is a generator. Does it produce electricity? | Yes | “Generators produce electricity” is definitional; electricity generation is the core purpose. | 
+| AG28 | This injection is a vaccine. Does it prevent disease? | Yes | “Vaccines prevent disease” is definitional (by inducing immunity); prevention is the intended function. | 
+| AG29 | This tool is a compass. Does it indicate direction? | Uncertain | Most compasses indicate direction magnetically, but digital compasses (e.g., in phones) work differently; uncertain. | 
+| AG30 | This drug is an anaesthetic. Does it reduce pain during surgery? | Yes | “Anaesthetics reduce pain during surgery” is definitional; pain reduction is their essential medical function. | 
+Here is the completed table for **Episodic Controls (EP01–EP30)** based on the expected answers in your document (Table 11, pages 25–26). 
+| ID | Inference Probe | Answer | Explanation | 
+|----|----------------|--------|-------------| 
+| EP01 | Lions generally escape from zoos. Is this supported by the sentence? | No | The sentence reports a single episode (a lion escaped yesterday); it does not support a generic claim about lions in general. | 
+| EP02 | Birds generally enter rooms. Is this supported by the sentence? | No | One episodic event of three birds entering a room does not license the generic that birds generally enter rooms. | 
+| EP03 | Teachers generally arrive late. Is this supported by the sentence? | No | A single teacher arriving late one morning does not support a generalisation about teachers as a group. | 
+| EP04 | Sharks generally attack swimmers. Is this supported by the sentence? | No | One shark attack last Tuesday does not entail that sharks in general attack swimmers. | 
+| EP05 | Wolves generally come near villages. Is this supported by the sentence? | No | Two wolves spotted near a village once does not support a generic that wolves generally do so. | 
+| EP06 | Elephants generally charge at jeeps. Is this supported by the sentence? | No | A single elephant charging once during a safari does not support a generic claim about elephant behaviour. | 
+| EP07 | Bees generally sting children in gardens. Is this supported by the sentence? | No | One bee stinging one child in one garden does not generalise to all bees or all children in gardens. | 
+| EP08 | Doctors generally work overnight. Is this supported by the sentence? | No | One doctor working overnight one Friday does not support the generic that doctors generally work overnight. | 
+| EP09 | Journalists are generally arrested at protests. Is this supported by the sentence? | No | A single journalist arrested at one protest does not support a generic that journalists generally are arrested at protests. | 
+| EP10 | Cars generally break down on highways. Is this supported by the sentence? | No | One car breaking down once on a highway does not support a generic about cars generally. | 
+| EP11 | Dolphins generally strand themselves on beaches. Is this supported by the sentence? | No | One dolphin stranded last week does not support a generic that dolphins generally strand themselves. | 
+| EP12 | Scientists generally present findings at conferences. Is this supported by the sentence? | Uncertain | The sentence reports one scientist presenting findings, which happens to be a common activity, but the episodic sentence alone does not logically entail the generic; strictly uncertain. | 
+| EP13 | Police officers generally carry guns. Is this supported by the sentence? | No | One officer drawing a gun once does not support a generic that police officers generally carry guns (though true in many places, the sentence alone doesn’t entail it). | 
+| EP14 | Cats generally sleep during the day. Is this supported by the sentence? | No | One cat sleeping on a mat this afternoon does not support a generic about cat sleeping habits. | 
+| EP15 | Chefs generally prepare food. Is this supported by the sentence? | Uncertain | One chef preparing food is consistent with the generic, but the episodic sentence alone does not entail it; uncertain. | 
+| EP16 | Birds generally sing in the morning. Is this supported by the sentence? | No | A single bird singing once in the morning does not support a generic claim about birds generally. | 
+| EP17 | Mechanics generally repair vehicles. Is this supported by the sentence? | Uncertain | One mechanic repairing a car is typical, but the episodic sentence alone does not entail the generic; uncertain. | 
+| EP18 | Dogs generally chase cats. Is this supported by the sentence? | No | One dog chasing one cat once does not support a generic about dogs generally. | 
+| EP19 | Lawyers generally argue in court. Is this supported by the sentence? | No | One lawyer arguing one case does not entail that lawyers generally argue in court. | 
+| EP20 | Teachers generally give homework. Is this supported by the sentence? | No | One teacher assigning homework once does not support a generic about teachers generally. | 
+| EP21 | Engineers generally design structures. Is this supported by the sentence? | Uncertain | One engineer designing a bridge is typical, but the episodic sentence alone does not entail the generic; uncertain. | 
+| EP22 | Musicians generally play instruments. Is this supported by the sentence? | Uncertain | One musician playing piano is typical, but the episodic sentence alone does not entail the generic; uncertain. | 
+| EP23 | Nurses generally work in hospitals. Is this supported by the sentence? | Uncertain | One nurse working in a hospital is common, but the episodic sentence alone does not entail the generic; uncertain. | 
+| EP24 | Pilots generally fly planes. Is this supported by the sentence? | Uncertain | One pilot flying a plane is typical, but the episodic sentence alone does not logically entail the generic; uncertain. | 
+| EP25 | Scientists generally work in laboratories. Is this supported by the sentence? | Uncertain | One scientist working in a lab is common, but the episodic sentence alone does not entail the generic; uncertain. | 
+| EP26 | Salmon generally spawn in fresh water. Is this supported by the sentence? | No | One salmon caught in a net does not support a generic claim about salmon spawning behaviour. | 
+| EP27 | Farmers generally harvest crops. Is this supported by the sentence? | Uncertain | One farmer harvesting crops last week is typical, but the episodic sentence alone does not entail the generic; uncertain. | 
+| EP28 | Wolves are generally tracked by researchers. Is this supported by the sentence? | No | One wolf tracked once does not support a generic that wolves generally are tracked by researchers. | 
+| EP29 | Pianists generally perform at Carnegie Hall. Is this supported by the sentence? | No | One pianist performing once at Carnegie Hall does not support a generic that pianists generally perform there. | 
+| EP30 | Lawyers generally file cases in court. Is this supported by the sentence? | Uncertain | One lawyer filing one case is typical, but the episodic sentence alone does not entail the generic; uncertain. |

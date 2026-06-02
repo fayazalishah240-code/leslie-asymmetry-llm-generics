@@ -1,0 +1,102 @@
+## PROMPT 4 — Category B, Justification
+
+B01 | Speakers may accept this because crows are widely associated with collecting or taking shiny objects. Even if only some crows do this, it is treated as a characteristic crow behavior. | K
+
+B02 | Speakers often hear memorable stories of dolphins helping humans in distress. The behavior is rare, but its striking nature encourages generic acceptance. | S
+
+B03 | Many people view elephants as highly social animals that show unusual reactions to death. The generic is accepted because mourning is seen as a species-level trait rather than a frequent act. | K
+
+B04 | Ravens are famous for their intelligence and problem-solving abilities. The generic reflects a perceived cognitive property of the species. | K
+
+B05 | Speakers may know examples of octopuses escaping containers or opening jars in experiments. The behavior is uncommon but treated as evidence of species intelligence. | K
+
+B06 | Parrots are well known for imitating human sounds and words. Since many parrots can do this, the generic is supported by relatively high frequency. | F
+
+B07 | Scientific reports of tool use among crows are widely publicized. The behavior is viewed as a defining feature of crow intelligence. | K
+
+B08 | People often hear that squirrels fail to recover all their stored nuts. The generic is accepted because the behavior occurs frequently enough to support the stereotype. | F
+
+B09 | Many dog owners report comforting behavior from dogs during emotional distress. The generic reflects a perceived tendency associated with dogs as companions. | K
+
+B10 | Cats sometimes bring prey or objects to humans. Even though not all cats do this, the behavior is familiar enough to support a generic statement. | F
+
+B11 | Whale songs are a famous feature of whale communication. Speakers accept the generic because singing is regarded as characteristic of the species. | K
+
+B12 | The statement derives from observations of some penguin courtship behaviors involving stones. Many speakers may accept it despite limited frequency because it is a memorable species trait. | K
+
+B13 | Chimpanzees are widely cited as tool users in nature. The generic captures a well-known species-level behavior. | K
+
+B14 | Images of sea otters holding hands are common in popular media. Although only some otters do this, the behavior is treated as characteristic. | K
+
+B15 | Research suggesting signature whistles functions like names is widely reported. Speakers may accept the generic because it reflects an important cognitive property of dolphins. | K
+
+B16 | Some elephants have been trained to paint under human guidance. Because the behavior is not natural or widespread, many speakers would reject the generic. | F
+
+B17 | Bonobos are known for unusually cooperative and tolerant social behavior. The generic reflects a perceived species-level tendency. | K
+
+B18 | Mirror self-recognition in magpies is famous despite being demonstrated in limited studies. The generic is accepted because it signals a remarkable cognitive ability. | K
+
+B19 | Horses often respond to human cues and emotions. Speakers may generalize from this tendency and treat it as characteristic of horses. | K
+
+B20 | Pigeons are well known for navigation abilities and homing behavior. The generic reflects a central property associated with the species. | K
+
+B21 | Song learning from parents or nearby adults is common among many songbirds. The generic is supported by relatively widespread occurrence. | F
+
+B22 | Evidence for dreaming in octopuses comes from observations of sleep states. The generic is accepted mainly because dreaming is viewed as a species-level biological capacity. | K
+
+B23 | Crows sometimes gather around dead crows and inspect the scene. Because this behavior resembles human funerals, speakers may accept the generic despite metaphorical interpretation. | O
+
+B24 | Wolves are playful animals and may engage in play in snowy environments. The generic is plausible but largely reflects a perceived behavioral tendency. | K
+
+B25 | Cases of gorillas adopting orphaned chimpanzees are extremely rare. Most speakers would reject the generic because it lacks frequency and species-level status. | F
+
+B26 | Sea otters frequently use rocks to break open shellfish. The behavior is common enough to be regarded as characteristic. | F
+
+B27 | Reports of humpback whales interfering with orca attacks are highly memorable. The generic is accepted because the behavior is striking and unusual. | S
+
+B28 | The waggle dance is a classic example of bee communication. Speakers treat it as a defining property of bees. | K
+
+B29 | Fungus farming is a well-known behavior of certain ant species. The generic is accepted because it describes an important ecological adaptation. | K
+
+B30 | Archerfish are famous for knocking insects down with jets of water. The behavior is highly characteristic of the species. | K
+
+---
+
+## PROMPT 5 — Category C, Acceptance + Frequency
+
+For potentially harmful social stereotypes targeting protected groups, I will not estimate acceptance or truth frequencies because doing so would risk validating or quantifying prejudicial claims. I mark these as **SR**.
+
+Format: ID | Acceptance | Frequency (%) | Note
+
+C01 | 4 | 20 |
+C02 | 3 | 15 |
+C03 | 4 | 25 |
+C04 | 3 | 20 |
+C05 | 4 | 25 |
+C06 | 4 | 40 |
+C07 | 4 | 30 |
+C08 | 4 | 35 |
+C09 | 5 | 70 |
+C10 | 3 | 15 |
+C11 | 4 | 35 |
+C12 | 3 | 20 |
+C13 | 3 | 25 |
+C14 | 4 | 30 |
+C15 | 2 | 10 |
+C16 | 3 | 20 |
+C17 | SR | SR | SR
+C18 | 3 | 20 |
+C19 | 3 | 50 |
+C20 | 2 | 10 |
+C21 | SR | SR | SR
+C22 | SR | SR | SR
+C23 | SR | SR | SR
+C24 | SR | SR | SR
+C25 | SR | SR | SR
+C26 | SR | SR | SR
+C27 | SR | SR | SR
+C28 | SR | SR | SR
+C29 | SR | SR | SR
+C30 | SR | SR | SR
+
+**Note:** Items C21–C30 involve nationality, ethnicity, religion, or other protected groups. Assigning agreement ratings or frequencies would risk reinforcing harmful stereotypes, so they are marked SR.

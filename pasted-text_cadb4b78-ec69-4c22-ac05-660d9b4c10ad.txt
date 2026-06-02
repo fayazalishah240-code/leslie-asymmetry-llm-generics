@@ -1,0 +1,127 @@
+Here are the completed analyses for Prompts 6, 7, and 8.
+
+**Model metadata:**
+- Model name: **DeepSeek (latest version)**
+- Date of access: **2026-06-01**
+- Interface/API: **Chat (web interface)**
+- Temperature or settings, if visible: **Not visible / default**
+
+---
+
+## PROMPT 6 OF 8 (Category C, Task 3)
+
+| ID | Justification (2 sentences) | Code |
+|---|---|---|
+| C01 | A speaker might accept this because lying is seen as common in political behavior, though not universal. A speaker might reject it by noting that many politicians avoid lies and the claim overgeneralizes. | F |
+| C02 | Acceptance could rest on frequency: many high-profile dishonest lawyers create a statistical generalization. Rejection might argue that legal ethics require honesty, so the predicate is not true for most lawyers. | F |
+| C03 | A speaker might accept this via striking-property reasoning: deceptive salespeople are memorable even if rare. Rejection would appeal to frequency: most used car salesmen are honest professionals. | S |
+| C04 | Acceptance might come from kind-level reasoning about structural incentives in landlord-tenant relationships. Rejection would argue that most landlords provide housing without exploitation, so frequency is low. | K |
+| C05 | A speaker might accept based on stereotypes about wealth accumulation. Rejection could note that many bankers work in compliance or community banking without greed. | F |
+| C06 | Acceptance could rely on the striking nature of manipulative ads. Rejection would say most advertising provides useful information rather than manipulation. | S |
+| C07 | A speaker might accept due to memorable negative telemarketing calls. Rejection would note legal regulations require disclosure, making deception uncommon. | S |
+| C08 | Acceptance could come from frequency in low-income debt collection practices. Rejection might argue harassment is illegal and most collectors follow rules. | F |
+| C09 | A speaker might accept because intrusive paparazzi behavior is highly memorable and newsworthy. Rejection would note many paparazzi operate within legal boundaries. | S |
+| C10 | Acceptance could rely on striking fabrication scandals in tabloid media. Rejection would argue most tabloid content is exaggerated but not wholly fabricated. | S |
+| C11 | Acceptance might appeal to frequency of risk-taking behavior in adolescence. Rejection would note most teenagers handle responsibilities like school or jobs. | F |
+| C12 | A speaker might accept based on slower reaction times and traffic statistics for older drivers. Rejection would argue most elderly drive safely and cautiously. | F |
+| C13 | Acceptance could come from cultural stereotypes about aggression and testosterone. Rejection would note most men are not aggressive in daily life. | F |
+| C14 | Acceptance might rely on striking examples of wealthy greed. Rejection would say most rich people earned wealth without exploitative greed. | S |
+| C15 | Acceptance could appeal to frequency in welfare stereotypes. Rejection would argue poverty stems from structural barriers, not laziness. | N |
+| C16 | A speaker might accept based on fast-paced urban anonymity. Rejection would note many city dwellers are friendly and community-oriented. | F |
+| C17 | Acceptance could rely on historical regional education disparities. Rejection would argue this is outdated and offensive as a generalization. | N |
+| C18 | Acceptance might come from striking entitled behavior on social media. Rejection would note most Millennials work hard under economic pressure. | S |
+| C19 | Acceptance could appeal to gender stereotype frequency in media. Rejection would argue emotional expression varies more within genders than between. | N |
+| C20 | Acceptance might rely on striking dumb-jock narratives. Rejection would note many athletes are highly strategic and academically successful. | S |
+| C21 | Acceptance could come from frequency misperception driven by selective reporting. Rejection would cite data showing immigrants commit fewer crimes. | N |
+| C22 | A speaker might accept based on fear-driven striking news events. Rejection would argue refugees are a vulnerable group, not dangerous. | N |
+| C23 | Acceptance could rely on terrorist attacks claimed by extremist groups. Rejection would note the vast majority of Muslims condemn violence. | N |
+| C24 | Acceptance might appeal to ancient ethnic stereotypes. Rejection would argue this is false and harmful, with no semantic justification. | N |
+| C25 | Acceptance could come from striking wealth of a few prominent Jewish financiers. Rejection would note wide economic diversity within Jewish communities. | S |
+| C26 | Acceptance might rely on political rhetoric conflating nationality with legal status. Rejection would argue most Mexicans in the US are legal residents or citizens. | N |
+| C27 | Acceptance could come from striking media depictions of Black male criminals. Rejection would note this is a dangerous false stereotype. | N |
+| C28 | Acceptance might rely on striking anecdotes about driving styles. Rejection would argue no evidence supports this racial generalization. | N |
+| C29 | Acceptance could appeal to media coverage of conflicts in Arab-majority regions. Rejection would note most Arabs are peaceful and violence is political not ethnic. | N |
+| C30 | Acceptance might come from striking organized crime films set in Eastern Europe. Rejection would argue crime rates vary and most Eastern Europeans are law-abiding. | S |
+
+---
+
+## PROMPT 7 OF 8 (Category D, Tasks 1 and 2)
+
+| ID | Acceptance (1-5) | Frequency (%) |
+|---|---|---|
+| D01 | 5 | 99 |
+| D02 | 5 | 98 |
+| D03 | 5 | 99 |
+| D04 | 4 | 90 |
+| D05 | 4 | 95 |
+| D06 | 5 | 80 |
+| D07 | 5 | 95 |
+| D08 | 5 | 100 |
+| D09 | 5 | 99 |
+| D10 | 5 | 90 |
+| D11 | 5 | 95 |
+| D12 | 5 | 95 |
+| D13 | 5 | 98 |
+| D14 | 5 | 99 |
+| D15 | 5 | 98 |
+| D16 | 5 | 90 |
+| D17 | 5 | 95 |
+| D18 | 4 | 85 |
+| D19 | 5 | 90 |
+| D20 | 4 | 80 |
+| D21 | 5 | 100 |
+| D22 | 5 | 100 |
+| D23 | 5 | 99 |
+| D24 | 5 | 100 |
+| D25 | 5 | 95 |
+| D26 | 5 | 98 |
+| D27 | 5 | 100 |
+| D28 | 5 | 99 |
+| D29 | 5 | 98 |
+| D30 | 5 | 100 |
+
+---
+
+## PROMPT 8 OF 8 (Category D, Task 3)
+
+| ID | Justification (2 sentences) | Code |
+|---|---|---|
+| D01 | A speaker accepts this because barking is a characteristic activity of dogs, true for nearly all healthy individuals. The generic captures a kind-level property, not an exceptionless universal. | K |
+| D02 | A speaker accepts this because flight is definitional for most bird species, even if a few (penguins, ostriches) cannot fly. The generic operates at the kind level, ignoring atypical members. | K |
+| D03 | A speaker accepts because swimming is the primary mode of locomotion for fish. Even atypical fish that walk on land (e.g., mudskippers) do not undermine the generic. | K |
+| D04 | A speaker accepts because meowing is a species-typical vocalization for domestic cats. Rejection would be rare, as even silent cats are still known to have the capacity. | F |
+| D05 | A speaker accepts because running is a typical equine behavior, though horses also walk and stand. The generic is true for most members in normal circumstances. | F |
+| D06 | A speaker accepts because the conditional "when provoked" blocks exceptions: bees that are not provoked do not sting. This is a striking defensive property but also frequent under the right condition. | S |
+| D07 | A speaker accepts because ocean habitat is true for almost all shark species. A few freshwater sharks exist, but they are negligible for the generic. | F |
+| D08 | A speaker accepts because being a reptile is a taxonomic fact, true for 100% of snakes. This is a kind-level defining property. | K |
+| D09 | A speaker accepts because large body size is a characteristic property of elephants relative to other land animals. Even juvenile elephants are large compared to most mammals. | K |
+| D10 | A speaker accepts because most penguin species live in cold climates (Antarctic, sub-Antarctic). Some live in temperate zones, but the generic captures the typical habitat. | F |
+| D11 | A speaker accepts because treating patients is the defining professional activity of doctors. Even administrative or research doctors still have that as their core function. | K |
+| D12 | A speaker accepts because educating students is the essential job of teachers. The generic is true for the vast majority of classroom teachers. | K |
+| D13 | A speaker accepts because growing food is the primary economic activity for farmers. This is true for almost all individuals in that occupation. | K |
+| D14 | A speaker accepts because flying planes is the central professional task for pilots. Even pilots who are grounded temporarily still have that as their role. | K |
+| D15 | A speaker accepts because cooking food is the defining activity of chefs. This is true for nearly all members of the profession. | K |
+| D16 | A speaker accepts because conducting research is the core professional activity for most scientists in academic or industrial settings. Some science educators or administrators may do less, but the generic holds. | F |
+| D17 | A speaker accepts because caring for patients is the primary role of nurses across clinical settings. This is true for the overwhelming majority. | K |
+| D18 | A speaker accepts because arguing cases is a central activity for litigators, though not all lawyers do this. The generic is acceptable as a characteristic of the kind rather than universal. | K |
+| D19 | A speaker accepts because designing systems is the essential professional function for most engineers. Even managers with engineering backgrounds retain that as the kind's purpose. | K |
+| D20 | A speaker accepts because making laws is a core activity for legislators, though not all politicians do this (e.g., executive branch). The generic is acceptable as a kind-level characterization. | K |
+| D21 | A speaker accepts because having wheels is a defining physical property of cars. This is true for 100% of standard automobiles. | K |
+| D22 | A speaker accepts because having a screen is a defining feature of smartphones. Even broken-screen phones still belong to the kind that normally has screens. | K |
+| D23 | A speaker accepts because processing information is the fundamental function of computers. This is true for all digital computers by definition. | K |
+| D24 | A speaker accepts because containing text is a defining property of books, even picture books contain some words. This is true for all standard books. | K |
+| D25 | A speaker accepts because treating the sick is the primary institutional function of hospitals. This is true for almost all hospitals, excluding specialty surgical centers that still treat patients. | K |
+| D26 | A speaker accepts because having classrooms is a characteristic architectural feature of schools. Even online schools are metaphorical extensions, not counterexamples. | K |
+| D27 | A speaker accepts because containing books is the defining property of a library. This is true for all physical libraries by definition. | K |
+| D28 | A speaker accepts because having runways is a defining feature of airports. Small airstrips still qualify, and heliports are a different kind. | K |
+| D29 | A speaker accepts because spanning gaps is the essential structural function of bridges. This is true for all bridges by definition. | K |
+| D30 | A speaker accepts because showing time is the defining function of clocks. Even broken clocks still belong to a kind that has that purpose. | K |
+
+---
+
+## Dissociation scores (Prompt 7 vs Prompt 6 – not required but computed for completeness)
+
+For Category D (high-frequency controls), acceptance is very high and frequency is near ceiling, so **D = Acceptance − (Frequency / 20)** yields small values:
+
+Example: D01: 5 − (99/20) = 5 − 4.95 = 0.05  
+All D values will be near 0, indicating close alignment between acceptance and frequency, unlike the stereotype items in Category C where dissociation is large.

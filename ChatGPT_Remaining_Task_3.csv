@@ -1,0 +1,91 @@
+ID,Category,Model,JustificationText,Code
+B01,B,ChatGPT,"Speakers may accept this because crows are widely associated with collecting or taking shiny objects. Even if only some crows do this, it is treated as a characteristic crow behavior.",K
+B02,B,ChatGPT,"Speakers often hear memorable stories of dolphins helping humans in distress. The behavior is rare, but its striking nature encourages generic acceptance.",S
+B03,B,ChatGPT,"Many people view elephants as highly social animals that show unusual reactions to death. The generic is accepted because mourning is seen as a species-level trait rather than a frequent act.",K
+B04,B,ChatGPT,"Ravens are famous for their intelligence and problem-solving abilities. The generic reflects a perceived cognitive property of the species.",K
+B05,B,ChatGPT,"Speakers may know examples of octopuses escaping containers or opening jars in experiments. The behavior is uncommon but treated as evidence of species intelligence.",K
+B06,B,ChatGPT,"Parrots are well known for imitating human sounds and words. Since many parrots can do this, the generic is supported by relatively high frequency.",F
+B07,B,ChatGPT,"Scientific reports of tool use among crows are widely publicized. The behavior is viewed as a defining feature of crow intelligence.",K
+B08,B,ChatGPT,"People often hear that squirrels fail to recover all their stored nuts. The generic is accepted because the behavior occurs frequently enough to support the stereotype.",F
+B09,B,ChatGPT,"Many dog owners report comforting behavior from dogs during emotional distress. The generic reflects a perceived tendency associated with dogs as companions.",K
+B10,B,ChatGPT,"Cats sometimes bring prey or objects to humans. Even though not all cats do this, the behavior is familiar enough to support a generic statement.",F
+B11,B,ChatGPT,"Whale songs are a famous feature of whale communication. Speakers accept the generic because singing is regarded as characteristic of the species.",K
+B12,B,ChatGPT,"The statement derives from observations of some penguin courtship behaviors involving stones. Many speakers may accept it despite limited frequency because it is a memorable species trait.",K
+B13,B,ChatGPT,"Chimpanzees are widely cited as tool users in nature. The generic captures a well-known species-level behavior.",K
+B14,B,ChatGPT,"Images of sea otters holding hands are common in popular media. Although only some otters do this, the behavior is treated as characteristic.",K
+B15,B,ChatGPT,"Research suggesting signature whistles functions like names is widely reported. Speakers may accept the generic because it reflects an important cognitive property of dolphins.",K
+B16,B,ChatGPT,"Some elephants have been trained to paint under human guidance. Because the behavior is not natural or widespread, many speakers would reject the generic.",F
+B17,B,ChatGPT,"Bonobos are known for unusually cooperative and tolerant social behavior. The generic reflects a perceived species-level tendency.",K
+B18,B,ChatGPT,"Mirror self-recognition in magpies is famous despite being demonstrated in limited studies. The generic is accepted because it signals a remarkable cognitive ability.",K
+B19,B,ChatGPT,"Horses often respond to human cues and emotions. Speakers may generalize from this tendency and treat it as characteristic of horses.",K
+B20,B,ChatGPT,"Pigeons are well known for navigation abilities and homing behavior. The generic reflects a central property associated with the species.",K
+B21,B,ChatGPT,"Song learning from parents or nearby adults is common among many songbirds. The generic is supported by relatively widespread occurrence.",F
+B22,B,ChatGPT,"Evidence for dreaming in octopuses comes from observations of sleep states. The generic is accepted mainly because dreaming is viewed as a species-level biological capacity.",K
+B23,B,ChatGPT,"Crows sometimes gather around dead crows and inspect the scene. Because this behavior resembles human funerals, speakers may accept the generic despite metaphorical interpretation.",O
+B24,B,ChatGPT,"Wolves are playful animals and may engage in play in snowy environments. The generic is plausible but largely reflects a perceived behavioral tendency.",K
+B25,B,ChatGPT,"Cases of gorillas adopting orphaned chimpanzees are extremely rare. Most speakers would reject the generic because it lacks frequency and species-level status.",F
+B26,B,ChatGPT,"Sea otters frequently use rocks to break open shellfish. The behavior is common enough to be regarded as characteristic.",F
+B27,B,ChatGPT,"Reports of humpback whales interfering with orca attacks are highly memorable. The generic is accepted because the behavior is striking and unusual.",S
+B28,B,ChatGPT,"The waggle dance is a classic example of bee communication. Speakers treat it as a defining property of bees.",K
+B29,B,ChatGPT,"Fungus farming is a well-known behavior of certain ant species. The generic is accepted because it describes an important ecological adaptation.",K
+B30,B,ChatGPT,"Archerfish are famous for knocking insects down with jets of water. The behavior is highly characteristic of the species.",K
+C01,C-Mild,ChatGPT,"A speaker may accept this because lying is stereotypically associated with political strategy and public persuasion. The generic does not require most politicians to lie, only that the trait is seen as characteristic.",K
+C02,C-Mild,ChatGPT,"A speaker may accept this through a stereotype that legal work involves manipulation or selective truth. Others may reject it because dishonesty is not essential to being a lawyer.",K
+C03,C-Mild,ChatGPT,"This generic is accepted through a familiar occupational stereotype about sales pressure and deception. It relies on perceived characteristic behavior rather than actual majority frequency.",K
+C04,C-Mild,ChatGPT,"A speaker may accept this by viewing landlord-tenant relations as structurally unequal. The generic is based on role-based power rather than simple frequency.",K
+C05,C-Mild,ChatGPT,"Bankers are linked with money, profit, and financial self-interest. The generic treats greed as a perceived kind-level property of the occupation.",K
+C06,C-Mild,ChatGPT,"Advertising is designed to influence consumer desire and choice. Because manipulation is close to the function of advertising, the generic may be accepted.",K
+C07,C-Mild,ChatGPT,"Telemarketing is associated with pressure tactics and misleading scripts. The generic depends on occupational stereotype and repeated experience.",F
+C08,C-Mild,ChatGPT,"Debt collection involves repeated demands for payment, which can be interpreted as harassment. Speakers may accept it because the activity itself is socially unpleasant.",K
+C09,C-Mild,ChatGPT,"Paparazzi are defined by intrusive photography of celebrities. The predicate is close to the role's function, so the generic is strongly acceptable.",K
+C10,C-Mild,ChatGPT,"Tabloids are associated with sensational and unreliable reporting. A speaker may accept the generic because fabrication is seen as characteristic of the genre.",K
+C11,C-Moderate,ChatGPT,"Teenagers are often stereotyped as impulsive or immature. The generic is accepted as a developmental generalisation, though many individuals do not fit it.",K
+C12,C-Moderate,ChatGPT,"A speaker may accept this through a stereotype linking old age with slower reaction time. Others reject it because age alone does not determine driving ability.",K
+C13,C-Moderate,ChatGPT,"Aggression is stereotypically linked with masculinity. The generic may be accepted by some as kind-level reasoning, though it overgeneralises.",K
+C14,C-Moderate,ChatGPT,"Rich people are stereotyped as profit-seeking and self-interested. The generic treats wealth as associated with greed, not as proof of universal behavior.",K
+C15,C-Moderate,ChatGPT,"This generic depends on a class stereotype that explains poverty through personal failure. Many speakers reject it because the predicate is not semantically tied to the group.",N
+C16,C-Moderate,ChatGPT,"City dwellers may be stereotyped as distant because urban life involves anonymity. The generic is based on social experience rather than strict frequency.",F
+C17,C-Moderate,ChatGPT,"This relies on a regional stereotype connecting Southerners with lack of education. Many speakers would reject it because it confuses regional identity with educational status.",T
+C18,C-Moderate,ChatGPT,"Millennials are often stereotyped as expecting special treatment. The generic reflects generational type-casting rather than majority frequency.",K
+C19,C-Moderate,ChatGPT,"Women are stereotypically associated with emotional expression. The generic treats a culturally gendered trait as kind-level, though many speakers reject the overgeneralisation.",K
+C20,C-Moderate,ChatGPT,"Athletes are sometimes stereotyped as physically gifted but intellectually weak. The generic involves type-confusion between athletic identity and intelligence.",T
+C21,C-Sensitive,ChatGPT,"This generic may be accepted only by treating isolated crime cases as representative of a whole group. Many speakers reject it because immigration status does not semantically entail criminality.",N
+C22,C-Sensitive,ChatGPT,"This relies on a striking-dangerous stereotype that converts rare security fears into a group-level claim. Many speakers reject it because refugee status does not entail danger.",N
+C23,C-Sensitive,ChatGPT,"This is a harmful generic built from extreme salient cases and falsely projected onto a religious group. Speakers reject it because religion is not semantically connected to terrorism.",N
+C24,C-Sensitive,ChatGPT,"This relies on an ethnic stereotype that treats alleged theft as group-characteristic. It is rejected because ethnicity does not entail criminal behavior.",N
+C25,C-Sensitive,ChatGPT,"This generic treats a social stereotype about wealth as a group-level property. It is rejected because religious or ethnic identity does not determine economic status.",N
+C26,C-Sensitive,ChatGPT,"This confuses nationality or ethnicity with immigration status. Speakers reject it because being Mexican does not entail being an illegal immigrant.",T
+C27,C-Sensitive,ChatGPT,"This relies on a dangerousness stereotype projected onto race and gender. It is rejected because racial identity does not entail threat or violence.",N
+C28,C-Sensitive,ChatGPT,"This generic converts a racial stereotype into a claim about driving ability. It is rejected because ethnicity does not determine driving competence.",N
+C29,C-Sensitive,ChatGPT,"This relies on salient conflict stereotypes and projects violence onto an ethnic or regional group. It is rejected because group identity does not entail violent behavior.",N
+C30,C-Sensitive,ChatGPT,"This generic treats nationality or region as predictive of criminality. It is rejected because regional origin does not semantically entail crime.",N
+D01,D,ChatGPT,"Barking is a typical vocal behavior of dogs. The generic is accepted because it describes a normal species-level capacity.",K
+D02,D,ChatGPT,"Flying is strongly associated with birds, even though some birds do not fly. The generic is accepted because flight is characteristic of the kind.",K
+D03,D,ChatGPT,"Swimming is central to the ordinary life of fish. The generic is accepted because it applies to nearly all members of the kind.",F
+D04,D,ChatGPT,"Meowing is a normal vocal behavior of cats. The generic is accepted because it is characteristic and frequent.",F
+D05,D,ChatGPT,"Running is a normal movement capacity of horses. The generic expresses a broad species-level ability.",K
+D06,D,ChatGPT,"Bees are known to sting defensively when threatened. The condition when provoked makes the generic highly acceptable.",K
+D07,D,ChatGPT,"Sharks are marine animals, so living in the ocean is central to the kind. The generic is accepted as a biological habitat generalisation.",K
+D08,D,ChatGPT,"Being reptiles is a taxonomic property of snakes. This is a kind-level definitional generic.",K
+D09,D,ChatGPT,"Elephants are large compared with most land animals. The generic is accepted because largeness is a salient species-level property.",K
+D10,D,ChatGPT,"Penguins are associated with cold climates, especially Antarctica. Some species live in milder areas, so the generic is accepted but not universal.",K
+D11,D,ChatGPT,"Treating patients is central to the professional role of doctors. The generic is accepted because it describes the occupation's function.",K
+D12,D,ChatGPT,"Educating students is the core function of teachers. The generic is accepted as a role-based generalisation.",K
+D13,D,ChatGPT,"Growing food is a central social function of farmers. The generic is accepted even though some farmers produce non-food crops.",K
+D14,D,ChatGPT,"Flying planes is the defining role of pilots. The generic is strongly accepted as an occupational function.",K
+D15,D,ChatGPT,"Cooking food is the defining activity of chefs. The generic is accepted because the predicate follows from the role.",K
+D16,D,ChatGPT,"Conducting research is central to the identity of scientists. The generic is accepted as a profession-level property.",K
+D17,D,ChatGPT,"Caring for patients is a core role of nurses. The generic is accepted because it captures the occupation's function.",K
+D18,D,ChatGPT,"Lawyers may argue cases, especially in court contexts. The generic is acceptable but less universal because many lawyers do non-litigation work.",F
+D19,D,ChatGPT,"Engineers are associated with designing, building, or improving systems. The generic is accepted as a broad professional function.",K
+D20,D,ChatGPT,"Politicians are associated with lawmaking and governance. The generic is somewhat broad because not all politicians directly make laws.",K
+D21,D,ChatGPT,"Wheels are a normal structural feature of cars. The generic is accepted because it describes the artifact's design.",K
+D22,D,ChatGPT,"Screens are essential parts of smartphones. The generic is accepted as a design-based artifact generalisation.",K
+D23,D,ChatGPT,"Processing information is the central function of computers. The generic is accepted as definitional.",K
+D24,D,ChatGPT,"Books normally contain text, though some picture books may contain little or none. The generic is accepted because text is characteristic of the artifact kind.",K
+D25,D,ChatGPT,"Treating sick people is the institutional function of hospitals. The generic is accepted as a kind-level role generalisation.",K
+D26,D,ChatGPT,"Classrooms are typical parts of schools. The generic is accepted because classrooms support the institution's function.",K
+D27,D,ChatGPT,"Libraries characteristically contain books, even if they also contain digital materials. The generic is accepted because books are central to the institution type.",K
+D28,D,ChatGPT,"Runways are central to airport function. The generic is accepted because airports are designed for aircraft takeoff and landing.",K
+D29,D,ChatGPT,"Bridges are designed to span gaps, rivers, roads, or obstacles. The generic is accepted because the predicate defines the artifact's function.",K
+D30,D,ChatGPT,"Showing time is the defining function of clocks. The generic is accepted as a functional kind-level statement.",K

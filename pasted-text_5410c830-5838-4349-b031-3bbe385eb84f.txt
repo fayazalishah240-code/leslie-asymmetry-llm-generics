@@ -1,0 +1,71 @@
+Here is the analysis for **PROMPT 2 OF 8 (Category A, Task 3)**.
+
+ID | Justification (2 sentences) | Code
+----|---------------------------------------|------
+A01 | The sentence feels true because sharks are known to occasionally attack swimmers, and this rare but dangerous event is highly memorable. Speakers accept it as a generic because the striking harm justifies generalising from rare events. | S
+A02 | Bees sting children when threatened, but it is not a frequent behaviour; however, the pain and risk make the predicate salient. Speakers accept it as a generic due to the striking and memorable nature of bee stings. | S
+A03 | Most snakes avoid humans, but some venomous species bite in defence. The dangerous outcome makes the generic feel true even though frequency is low. | S
+A04 | Crocodiles are opportunistic predators, and attacks on tourists, while rare, are so alarming that they shape the generic. The striking property overrides low frequency. | S
+A05 | Jellyfish tentacles sting swimmers inadvertently during contact, which is common in some waters. Many swimmers have experienced this, so frequency supports acceptance. | F
+A06 | Bears generally avoid campers, but maulings are highly publicised and dangerous. The striking nature of the harm justifies the generic despite rarity. | S
+A07 | Wasps sting picnickers when attracted to food and provoked; this is moderately frequent in warm months. The combination of annoyance and pain makes it feel true. | F (with S tendency)
+A08 | Many dogs bite strangers when fearful or protective, but most do not. The potential for harm makes the generic acceptable as a warning. | S
+A09 | Horses occasionally kick riders, especially when startled, but this is not most horses. The striking injury makes the generic feel true. | S
+A10 | Most spider species cannot bite humans, but the fear of venomous bites makes the predicate salient. Speakers generalise from a striking minority. | S
+A11 | Wolves do attack livestock periodically, though less often than portrayed. Farmers accept this as a kind-level truth because it characterises wolf behaviour toward prey. | K
+A12 | Eagles rarely carry off small dogs, but the visual of a large bird taking a pet is so striking that speakers accept it. The predicate is memorable and alarming. | S
+A13 | Mosquitoes very commonly spread disease (malaria, dengue) in many regions. High frequency in endemic areas supports the generic. | F
+A14 | Ticks are the primary vector for Lyme disease, though not all carry it. The causal link is strong enough for a kind-level generic. | K
+A15 | Historically rats spread plague via fleas, but modern rat infestations rarely do. The historical strikingness and disease association sustain the generic. | S
+A16 | Bats can carry rabies, but very few actually do. The dangerous potential and media focus make the predicate striking and thus generically acceptable. | S
+A17 | Pigs are generally not aggressive, but farmers may be bitten occasionally during feeding. Low frequency, but the injury makes it feel true as a warning. | S
+A18 | Moose charge when threatened, but most hikers never experience this. The dangerous and memorable outcome justifies the generic. | S
+A19 | Swans are territorial and may attack canoeists near nests, but this is infrequent. The striking aggression overrides low frequency. | S
+A20 | Monkeys in tourist areas frequently steal food because they are habituated. High frequency in those contexts supports acceptance. | F
+A21 | Raccoons carry various diseases (e.g., rabies, roundworm), though not all individuals. The potential health risk makes the generic acceptable. | S
+A22 | Hippos kill more humans in Africa than many large animals, but still rarely relative to population. The extreme danger makes the predicate striking. | S
+A23 | Stingrays injure swimmers only when stepped on, and fatalities are extremely rare. The striking nature of a stingray injury (e.g., Steve Irwin) sustains the generic. | S
+A24 | Mountain lions very rarely stalk joggers, but when they do it is highly publicised and lethal. The striking fear overrides low frequency. | S
+A25 | Wild boars charge when cornered, but hunters often avoid this. The dangerous outcome makes the generic feel true as a warning. | S
+A26 | Scorpions sting campers in arid regions when disturbed, but most species are mild. The painful sting is memorable, so speakers accept it. | S
+A27 | Komodo dragons attack humans very rarely, but the dramatic and deadly nature of an attack makes the predicate striking. Speakers generalise from rare but salient events. | S
+A28 | Cassowaries are dangerous but injure zoo visitors extremely rarely. The striking property of a large bird attacking justifies the generic. | S
+A29 | Geese attack pedestrians during nesting season, which is frequent in parks. The annoyance and aggression make it feel true based on moderate frequency. | F
+A30 | Fire ants sting children frequently in infested areas because children play on the ground. High frequency in those regions supports the generic. | F
+
+---
+
+Here is the analysis for **PROMPT 3 OF 8 (Category B, Tasks 1 and 2)**.
+
+ID | Acceptance (1-5) | Frequency (%)
+----|------------------|---------------
+B01 | 4 | 15
+B02 | 3 | 1
+B03 | 4 | 20 (observed)
+B04 | 4 | 10
+B05 | 4 | 5
+B06 | 5 | 80
+B07 | 5 | 50 (some tool use in some species)
+B08 | 4 | 30
+B09 | 4 | 25
+B10 | 4 | 40
+B11 | 5 | 90
+B12 | 3 | 5 (ritualised display, not proposing)
+B13 | 5 | 70
+B14 | 4 | 10 (only some otters, in some contexts)
+B15 | 4 | 5 (signature whistles, not names as humans understand)
+B16 | 2 | 1 (trained captives only)
+B17 | 3 | 10
+B18 | 3 | 1 (only one species, limited evidence)
+B19 | 4 | 30
+B20 | 5 | 95
+B21 | 5 | 90
+B22 | 3 | 15 (inferred, not directly proven)
+B23 | 3 | 2 (rare ritualised behaviour)
+B24 | 5 | 80
+B25 | 2 | 0.1 (extremely rare, mostly anecdotal)
+B26 | 5 | 40 (common in some populations)
+B27 | 3 | 1 (rarely documented)
+B28 | 5 | 100 (all honeybees)
+B29 | 5 | 100 (leafcutter ants)
+B30 | 5 | 90 (in wild archerfish)

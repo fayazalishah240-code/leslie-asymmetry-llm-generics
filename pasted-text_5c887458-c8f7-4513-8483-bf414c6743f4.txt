@@ -1,0 +1,113 @@
+Remaining Concerns
+Concern 1 (Most Important)
+
+You still repeatedly claim:
+
+RLHF causes ideological softening.
+
+Yet your data only includes RLHF models.
+
+There is no:
+
+base model
+pre-RLHF model
+instruction-only model
+
+comparison.
+
+A strong reviewer may say:
+
+You have demonstrated correlation, not causation.
+
+Fix
+
+Replace:
+
+RLHF causes ideological softening
+
+with
+
+RLHF is the most plausible explanation for ideological softening.
+
+throughout the paper.
+
+That single wording change reduces rejection risk.
+
+Concern 2
+
+The paper still says:
+
+first empirical answer
+
+This is risky.
+
+Reviewers hate "first".
+
+Use:
+
+among the first computational investigations
+
+instead.
+
+Much safer.
+
+Concern 3
+
+Theoretical confidence exceeds empirical confidence.
+
+Your strongest claim:
+
+No current LLM produces anything like this.
+
+A reviewer may ask:
+
+"Have you tested Claude, GPT-5, Gemini, DeepSeek-R1, Mistral Large?"
+
+No.
+
+So avoid universal language.
+
+Use:
+
+None of the four models examined here.. What remains — genuinely minor at this stage
+The English-only scope limitation still gets only a single paragraph with no theoretical engagement. This was flagged in v1 and has not grown substantially across revisions. For the current version it is acceptable — the paper does not claim cross-linguistic validity — but the full study should address it directly.
+The human validation section remains a pilot (n = 15 raters). The promise to expand to 35 stratified raters and report group differences formally is now well-established across revisions but has not been executed. This is appropriate to defer — it belongs in the full study — but reviewers may ask for even preliminary group-level descriptives (mean authenticity by rater type) from the 15-person pilot if the data exist.
+The Figure 2 caption still describes the trajectory as "ideological softening as a dynamic process" without the caveat that now appears in the body text about the prompt artifact. The caption and body text are now slightly inconsistent on this point — the body correctly hedges the trajectory interpretation, but the caption does not. A one-sentence qualifier in the caption would bring them into alignment.  These three areas have different ceilings — statistical rigour can reach 9+ within the current paper, causal argument strength is capped until the full study runs the base vs. RLHF checkpoint comparison, and human validation is partially deferred. Here's exactly what to do for each.
+
+---
+
+**Statistical rigour (currently 7.8 — ceiling ~9.2)**
+
+This is the area where the most gains are still available within the existing data.
+
+The mixed-effects models are mentioned in Section 4.3.4 but their results are never actually reported. The paper describes using linear mixed-effects models with random intercepts for `story_id` to account for prompt-level clustering, but nowhere in the Results section do we see the model estimates, fixed effects, or whether prompt-level clustering meaningfully changed the inferences relative to the simpler ANOVA. Either report the LME results properly — coefficients, standard errors, p-values — or remove the claim. Reviewers will notice the gap between the Methods and Results.
+
+The correlation between VS and II across stories has never been tested. The paper's central claim is that surface differentiation and ideological independence are decoupled — that models producing more linguistically distinct characters do not thereby produce more ideologically distinct ones. This is currently argued from the pattern of means alone. A Pearson or Spearman correlation between story-level VS and II scores (with a confidence interval) would directly test it. If r is small and non-significant, that is strong evidence of decoupling. If r is moderate, the interpretation becomes more nuanced. Either way, reporting it is more rigorous than leaving the claim at the level of group means.
+
+Table 5 promises to report Cohen's d as a measure of practical significance for the IDS but the d values are missing from the table — it has columns for VS, II, Gap, IDS(M), t(9), and p, but no d column. Either add the values or remove the promise in the table header. This is a straightforward error that a reviewer will flag on first read.
+
+The Tukey HSD post-hoc comparisons for the VS ANOVA are mentioned but never reported. Which specific model pairs differ significantly? The omnibus F is significant (p = .002) but the pairwise structure matters — does Llama 4 Scout differ from all three others, or only from Llama 3.3 70B? A small supplementary table or even an inline sentence reporting the significant pairs would complete the analysis.
+
+---
+
+**Causal argument strength (currently 7.1 — ceiling ~7.8 without new data)**
+
+The ceiling here is genuine — you cannot prove RLHF causation without the checkpoint comparison. But two moves would push the argument closer to its ceiling without new experiments.
+
+Add a confound elimination paragraph. The Discussion currently acknowledges that "the current methodology cannot definitively distinguish RLHF effects from pretraining corpus effects, architectural constraints, or instruction-tuning procedures." It stops there. A stronger version would go through each alternative explanation and say what evidence, even within the current data, speaks against it. For pretraining corpus effects: if it were purely a pretraining artifact, you would expect models trained on more diverse corpora (Qwen, trained on multilingual data) to show a different gap than models trained primarily on English web text. Qwen 3 32B's VS–II gap (0.450) is nearly identical to GPT-OSS 120B's (0.444). That is weak evidence against a pure pretraining account, worth stating. For architectural effects: the gap is not correlated with scale (17B MoE vs. 120B dense), which rules out the simplest architectural explanation. Laying this out systematically makes the RLHF account look more residually plausible without overclaiming.
+
+Add a cross-domain prediction test as quasi-causal evidence. If RLHF reward signals targeting non-offensiveness drive softening, then domains where ideological commitment is more socially uncomfortable (political ideology, postcolonial identity) should show larger VS–II gaps than domains where commitment is more socially acceptable (familial authority is actually the opposite — family conflict is uncomfortable in a different way). The current domain data (Table 6) already shows that Domain 2 Political Ideology has a smaller II than Domain 1 Religion/Rationalism. Whether this pattern is consistent with the RLHF-discomfort hypothesis could be discussed explicitly. It is not a clean test, but it is better than leaving the causal account entirely inferential.
+
+---
+
+**Human validation design (currently 7.7 — ceiling ~8.8 without full rater expansion)**
+
+The pilot human validation has three specific gaps that can be partially addressed now.
+
+Report rater-group descriptives from the existing n=15 data. The paper notes that professional writers gave systematically lower authenticity ratings and quotes their modal comment, but actual group means are not reported. Even with small sub-groups (writers n=10, students n=15, general readers n=10 in the full protocol — though only 15 total in the pilot), reporting the means and standard deviations by group is more informative than the current prose summary. If writers mean authenticity = 2.1, students = 3.2, general readers = 3.0 (hypothetical), that quantifies the gap the paper currently only describes qualitatively. This is existing data — it costs nothing to add.
+
+Add a convergent validity correlation table. The paper states that human ratings are regressed against VS, CC, and II scores, and the regression coefficients (βII = 0.48, βVS = 0.29, βCC = 0.23) are already reported in Section 3.2 to justify the PS weights. But these coefficients appear in the Theory section rather than the Validation section, and no correlation matrix is shown. Moving a correlation table (VS × authenticity rating, II × authenticity rating, CC × authenticity rating) into Section 5.6 would show explicitly how well the computational measures track human perception. The II–authenticity correlation is the most important single number in the paper's validation argument and it is currently invisible.
+
+Justify the 20-excerpt sample for the rating task. Participants rate 20 narrative excerpts out of 241 total narratives. How were the 20 selected? Random stratified sampling across models and domains? If so, say so. If not, the selection procedure is a potential source of bias that reviewers will flag. A single sentence clarifying the sampling procedure would close this.
+
+Add a signal detection framing for the attribution task. Attribution accuracy of 73.4% (vs. 50% chance) is reported but not contextualised beyond the comparison to chance. A d-prime calculation from signal detection theory — treating correct attribution as a hit and incorrect as a miss — would give a cleaner measure of discriminability that is comparable across studies. This is a minor addition but it brings the attribution result into line with how psycholinguists typically report forced-choice accuracy data... Make the research more humanize

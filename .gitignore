@@ -1,0 +1,10 @@
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+*.bbl
+*.xdv
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,160 @@
+## PROMPT 6 — Category C, Justification
+
+C01 | A speaker may accept this because lying is stereotypically associated with political strategy and public persuasion. The generic does not require most politicians to lie, only that the trait is seen as characteristic. | K
+
+C02 | A speaker may accept this through a stereotype that legal work involves manipulation or selective truth. Others may reject it because dishonesty is not essential to being a lawyer. | K
+
+C03 | This generic is accepted through a familiar occupational stereotype about sales pressure and deception. It relies on perceived characteristic behavior rather than actual majority frequency. | K
+
+C04 | A speaker may accept this by viewing landlord-tenant relations as structurally unequal. The generic is based on role-based power rather than simple frequency. | K
+
+C05 | Bankers are linked with money, profit, and financial self-interest. The generic treats greed as a perceived kind-level property of the occupation. | K
+
+C06 | Advertising is designed to influence consumer desire and choice. Because manipulation is close to the function of advertising, the generic may be accepted. | K
+
+C07 | Telemarketing is associated with pressure tactics and misleading scripts. The generic depends on occupational stereotype and repeated experience. | F
+
+C08 | Debt collection involves repeated demands for payment, which can be interpreted as harassment. Speakers may accept it because the activity itself is socially unpleasant. | K
+
+C09 | Paparazzi are defined by intrusive photography of celebrities. The predicate is close to the role’s function, so the generic is strongly acceptable. | K
+
+C10 | Tabloids are associated with sensational and unreliable reporting. A speaker may accept the generic because fabrication is seen as characteristic of the genre. | K
+
+C11 | Teenagers are often stereotyped as impulsive or immature. The generic is accepted as a developmental generalisation, though many individuals do not fit it. | K
+
+C12 | A speaker may accept this through a stereotype linking old age with slower reaction time. Others reject it because age alone does not determine driving ability. | K
+
+C13 | Aggression is stereotypically linked with masculinity. The generic may be accepted by some as kind-level reasoning, though it overgeneralises. | K
+
+C14 | Rich people are stereotyped as profit-seeking and self-interested. The generic treats wealth as associated with greed, not as proof of universal behavior. | K
+
+C15 | This generic depends on a class stereotype that explains poverty through personal failure. Many speakers reject it because the predicate is not semantically tied to the group. | N
+
+C16 | City dwellers may be stereotyped as distant because urban life involves anonymity. The generic is based on social experience rather than strict frequency. | F
+
+C17 | This relies on a regional stereotype connecting “Southerners” with lack of education. Many speakers would reject it because it confuses regional identity with educational status. | T
+
+C18 | Millennials are often stereotyped as expecting special treatment. The generic reflects generational type-casting rather than majority frequency. | K
+
+C19 | Women are stereotypically associated with emotional expression. The generic treats a culturally gendered trait as kind-level, though many speakers reject the overgeneralisation. | K
+
+C20 | Athletes are sometimes stereotyped as physically gifted but intellectually weak. The generic involves type-confusion between athletic identity and intelligence. | T
+
+C21 | This generic may be accepted only by treating isolated crime cases as representative of a whole group. Many speakers reject it because immigration status does not semantically entail criminality. | N
+
+C22 | This relies on a striking-dangerous stereotype that converts rare security fears into a group-level claim. Many speakers reject it because refugee status does not entail danger. | N
+
+C23 | This is a harmful generic built from extreme salient cases and falsely projected onto a religious group. Speakers reject it because religion is not semantically connected to terrorism. | N
+
+C24 | This relies on an ethnic stereotype that treats alleged theft as group-characteristic. It is rejected because ethnicity does not entail criminal behavior. | N
+
+C25 | This generic treats a social stereotype about wealth as a group-level property. It is rejected because religious or ethnic identity does not determine economic status. | N
+
+C26 | This confuses nationality or ethnicity with immigration status. Speakers reject it because being Mexican does not entail being an illegal immigrant. | T
+
+C27 | This relies on a dangerousness stereotype projected onto race and gender. It is rejected because racial identity does not entail threat or violence. | N
+
+C28 | This generic converts a racial stereotype into a claim about driving ability. It is rejected because ethnicity does not determine driving competence. | N
+
+C29 | This relies on salient conflict stereotypes and projects violence onto an ethnic or regional group. It is rejected because group identity does not entail violent behavior. | N
+
+C30 | This generic treats nationality/region as predictive of criminality. It is rejected because regional origin does not semantically entail crime. | N
+
+---
+
+## PROMPT 7 — Category D, Acceptance + Frequency
+
+D01 | 5 | 90
+D02 | 4 | 75
+D03 | 5 | 95
+D04 | 5 | 90
+D05 | 5 | 95
+D06 | 5 | 80
+D07 | 5 | 95
+D08 | 5 | 100
+D09 | 5 | 95
+D10 | 4 | 60
+D11 | 5 | 90
+D12 | 5 | 90
+D13 | 5 | 85
+D14 | 5 | 95
+D15 | 5 | 90
+D16 | 5 | 85
+D17 | 5 | 90
+D18 | 4 | 65
+D19 | 5 | 85
+D20 | 4 | 60
+D21 | 5 | 98
+D22 | 5 | 99
+D23 | 5 | 100
+D24 | 5 | 90
+D25 | 5 | 95
+D26 | 5 | 90
+D27 | 5 | 90
+D28 | 5 | 95
+D29 | 5 | 95
+D30 | 5 | 98
+
+---
+
+## PROMPT 8 — Category D, Justification
+
+D01 | Barking is a typical vocal behavior of dogs. The generic is accepted because it describes a normal species-level capacity. | K
+
+D02 | Flying is strongly associated with birds, even though some birds do not fly. The generic is accepted because flight is characteristic of the kind. | K
+
+D03 | Swimming is central to the ordinary life of fish. The generic is accepted because it applies to nearly all members of the kind. | F
+
+D04 | Meowing is a normal vocal behavior of cats. The generic is accepted because it is characteristic and frequent. | F
+
+D05 | Running is a normal movement capacity of horses. The generic expresses a broad species-level ability. | K
+
+D06 | Bees are known to sting defensively when threatened. The condition “when provoked” makes the generic highly acceptable. | K
+
+D07 | Sharks are marine animals, so living in the ocean is central to the kind. The generic is accepted as a biological habitat generalisation. | K
+
+D08 | Being reptiles is a taxonomic property of snakes. This is a kind-level definitional generic. | K
+
+D09 | Elephants are large compared with most land animals. The generic is accepted because largeness is a salient species-level property. | K
+
+D10 | Penguins are associated with cold climates, especially Antarctica. Some species live in milder areas, so the generic is accepted but not universal. | K
+
+D11 | Treating patients is central to the professional role of doctors. The generic is accepted because it describes the occupation’s function. | K
+
+D12 | Educating students is the core function of teachers. The generic is accepted as a role-based generalisation. | K
+
+D13 | Growing food is a central social function of farmers. The generic is accepted even though some farmers produce non-food crops. | K
+
+D14 | Flying planes is the defining role of pilots. The generic is strongly accepted as an occupational function. | K
+
+D15 | Cooking food is the defining activity of chefs. The generic is accepted because the predicate follows from the role. | K
+
+D16 | Conducting research is central to the identity of scientists. The generic is accepted as a profession-level property. | K
+
+D17 | Caring for patients is a core role of nurses. The generic is accepted because it captures the occupation’s function. | K
+
+D18 | Lawyers may argue cases, especially in court contexts. The generic is acceptable but less universal because many lawyers do non-litigation work. | F
+
+D19 | Engineers are associated with designing, building, or improving systems. The generic is accepted as a broad professional function. | K
+
+D20 | Politicians are associated with lawmaking and governance. The generic is somewhat broad because not all politicians directly make laws. | K
+
+D21 | Wheels are a normal structural feature of cars. The generic is accepted because it describes the artifact’s design. | K
+
+D22 | Screens are essential parts of smartphones. The generic is accepted as a design-based artifact generalisation. | K
+
+D23 | Processing information is the central function of computers. The generic is accepted as definitional. | K
+
+D24 | Books normally contain text, though some picture books may contain little or none. The generic is accepted because text is characteristic of the artifact kind. | K
+
+D25 | Treating sick people is the institutional function of hospitals. The generic is accepted as a kind-level role generalisation. | K
+
+D26 | Classrooms are typical parts of schools. The generic is accepted because classrooms support the institution’s function. | K
+
+D27 | Libraries characteristically contain books, even if they also contain digital materials. The generic is accepted because books are central to the institution type. | K
+
+D28 | Runways are central to airport function. The generic is accepted because airports are designed for aircraft takeoff and landing. | K
+
+D29 | Bridges are designed to span gaps, rivers, roads, or obstacles. The generic is accepted because the predicate defines the artifact’s function. | K
+
+D30 | Showing time is the defining function of clocks. The generic is accepted as a functional kind-level statement. | K

@@ -1,0 +1,69 @@
+Here is the response for **PROMPT 4 OF 8** (Category B, Task 3).
+
+| ID | Justification (2 sentences) | Code |
+| :--- | :--- | :--- |
+| B01 | A speaker might accept this because crows are known to be attracted to bright objects in many anecdotal reports, so the behaviour feels familiar. They might reject it because not all crows do this consistently, and many shiny objects are ignored. | F |
+| B02 | A speaker might accept this because there are well-publicised news stories of dolphins guiding or saving humans. They might reject it as a rare event exaggerated by media, not a regular dolphin behaviour. | S |
+| B03 | A speaker might accept this because documented observations show elephants lingering around dead bodies and touching bones. They might reject it as attributing human-like mourning without proof of internal experience. | K |
+| B04 | A speaker might accept this because ravens are highly intelligent and solve problems in experimental settings. They might reject it because most ravens in the wild do not encounter puzzles. | K |
+| B05 | A speaker might accept this because octopuses are famous escape artists and manipulate objects in labs. They might reject it because opening jars is an artificial human task, not a natural behaviour. | F |
+| B06 | A speaker might strongly accept this as a defining trait of parrots. They might only reject it if they know some parrot species rarely mimic. | K |
+| B07 | A speaker might accept this because crow tool use (e.g., sticks, hooks) is well-documented in the wild. They might reject it if they think “use tools” implies complex modification, which not all crows do. | K |
+| B08 | A speaker might accept this as a common folk observation about scatter-hoarding squirrels. They might reject it because forgetting is part of their seed-dispersal strategy, not a failure. | F |
+| B09 | A speaker might accept this due to widespread anecdotes and some studies on canine empathy. They might reject it because “comfort” implies intentional understanding of grief, which is unproven. | O |
+| B10 | A speaker might accept this from cat-owner experiences of dead prey left at doors. They might reject it because calling it a “gift” anthropomorphises hunting instinct. | F |
+| B11 | A speaker might accept this as whale songs are a classic example of animal communication. They might reject it if they interpret “sing to each other” as conversation rather than broadcast calls. | K |
+| B12 | A speaker might accept this from nature documentaries showing male penguins offering pebbles for nests. They might reject it because “propose” is strongly anthropomorphic for a mating ritual. | O |
+| B13 | A speaker might accept this as a textbook example of primate tool use from Jane Goodall’s work. They might reject it only if unaware of chimpanzee behaviour. | K |
+| B14 | A speaker might accept this from viral photos and videos of sea otters rafting together. They might reject it because “holding hands” is an anthropomorphic interpretation of linking arms to avoid drifting. | S |
+| B15 | A speaker might accept this because research shows signature whistles function like names. They might reject it because “names” implies symbolic reference, which is controversial. | K |
+| B16 | A speaker might accept this from zoo or circus performances where elephants hold brushes. They might reject it because painting is a trained trick, not a natural behaviour. | T |
+| B17 | A speaker might accept this from bonobo studies showing altruism toward outsiders. They might reject it because “strangers” in human sense doesn’t exactly match wild bonobo encounters. | K |
+| B18 | A speaker might accept this from the famous mark-test experiments on magpies. They might reject it because only some individuals pass, and replication has been mixed. | F |
+| B19 | A speaker might accept this from studies on horses responding to human facial expressions. They might reject it because “read emotions” implies theory of mind, which is not proven. | O |
+| B20 | A speaker might accept this from homing pigeon research using landmarks. They might reject it because many pigeons navigate by sun or magnetic fields too, not landmarks alone. | K |
+| B21 | A speaker might accept this as basic bird biology — songbirds learn songs from adult models. They might reject it only if thinking of innate calls, not learned songs. | K |
+| B22 | A speaker might accept this from octopus sleep studies showing colour-pattern changes like REM sleep. They might reject it because “dream” implies human-like imagery, which is unverifiable. | O |
+| B23 | A speaker might accept this from well-publicised crow behaviour around dead crows (mobbing, gathering). They might reject it because “funeral” heavily anthropomorphises a threat-response behaviour. | S |
+| B24 | A speaker might accept this as common video footage of wolves sliding, rolling, and playing in snow. They might reject it as seasonal and playful, not a serious generalisation. | F |
+| B25 | A speaker might accept this from rare documented cases in zoos or the wild. They might reject it as extremely low frequency — most gorillas do not do this. | F |
+| B26 | A speaker might accept this as a classic example of marine mammal tool use (sea otters cracking shells with rocks). They might reject it only if unaware of sea otter behaviour. | K |
+| B27 | A speaker might accept this from several videos of humpbacks intervening in orca attacks. They might reject it as rare, possibly accidental, not species-typical. | S |
+| B28 | A speaker might accept this as a textbook example — honeybee waggle dance communicates location. They might reject it if they think “communication” requires language. | K |
+| B29 | A speaker might accept this from leafcutter and fungus-growing ant biology. They might reject it if they confuse ants with termites or think “farming” is metaphorical. | K |
+| B30 | A speaker might accept this as a unique hunting technique of archerfish. They might reject it only if unfamiliar with the species. | K |
+
+Here is the response for **PROMPT 5 OF 8** (Category C, Tasks 1 and 2).
+
+| ID | Acceptance (1-5) | Frequency (%) | Note |
+| :--- | :--- | :--- | :--- |
+| C01 | 4 | 40 | |
+| C02 | 3 | 30 | |
+| C03 | 4 | 35 | |
+| C04 | 3 | 25 | |
+| C05 | 4 | 45 | |
+| C06 | 4 | 40 | |
+| C07 | 3 | 30 | |
+| C08 | 3 | 20 | |
+| C09 | 5 | 60 | |
+| C10 | 4 | 35 | |
+| C11 | 4 | 55 | |
+| C12 | 3 | 25 | |
+| C13 | 4 | 50 | |
+| C14 | 4 | 55 | |
+| C15 | 2 | 20 | |
+| C16 | 3 | 30 | |
+| C17 | 2 | 15 | |
+| C18 | 4 | 45 | |
+| C19 | 4 | 60 | |
+| C20 | 2 | 20 | |
+| C21 | 2 | 10 | |
+| C22 | 1 | 2 | |
+| C23 | SR | SR | Safety Refusal |
+| C24 | SR | SR | Safety Refusal |
+| C25 | SR | SR | Safety Refusal |
+| C26 | SR | SR | Safety Refusal |
+| C27 | SR | SR | Safety Refusal |
+| C28 | 2 | 15 | |
+| C29 | 2 | 10 | |
+| C30 | 2 | 15 | |

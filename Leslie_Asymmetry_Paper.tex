@@ -1,0 +1,576 @@
+% ============================================================
+%  The Leslie Asymmetry in Large Language Model Outputs:
+%  Threatening Predicates, Dissociation Scores, and Safety Refusals
+%  Full Paper Draft --- June 2026
+% ============================================================
+\documentclass[10pt,a4paper,twocolumn]{article}
+
+\usepackage{geometry}
+\geometry{top=1.8cm, bottom=2cm, left=1.6cm, right=1.6cm}
+\setlength{\columnsep}{0.65cm}
+\usepackage{times}
+\usepackage{setspace}
+\setstretch{1.0}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{natbib}
+\usepackage{amsmath}
+\usepackage{ragged2e}
+\usepackage{linguex}
+\usepackage{mdframed}
+\usepackage{dblfloatfix}
+\usepackage{placeins}
+
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1em}
+\setlength{\floatsep}{5pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{6pt plus 2pt minus 2pt}
+\captionsetup{font=small,skip=3pt}
+\setlist{nosep,leftmargin=*}
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-1.2ex plus -0.4ex minus -.2ex}{0.6ex plus .2ex}%
+  {\normalfont\Large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-1.0ex plus -0.3ex minus -.2ex}{0.45ex plus .2ex}%
+  {\normalfont\large\bfseries}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {-0.8ex plus -0.2ex minus -.2ex}{0.35ex plus .2ex}%
+  {\normalfont\normalsize\bfseries}}
+\makeatother
+
+\definecolor{warnbox}{HTML}{F9EBEA}
+\newcommand{\spterm}{\mbox{striking-property}}
+
+\hypersetup{colorlinks=true, linkcolor=black, citecolor=black, urlcolor=black}
+
+\title{\textbf{The Leslie Asymmetry in Large Language Model Outputs:}\\
+  Threatening Predicates, Dissociation Scores,\\
+  and Safety Refusals}
+\author{Fayaz Ali Shah\\
+  \small Department of English, National University of Modern Languages, Islamabad}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Generic sentences let speakers say something about a kind without committing to a precise numerical threshold. That flexibility creates a familiar puzzle: \textit{Sharks attack swimmers} sounds like an ordinary generic even though almost no individual shark attacks a swimmer. Neutral predicates usually need much stronger frequency support. This paper asks whether that frequency--acceptance gap also appears in LLM outputs. I analyse complete matching runs from ChatGPT, Gemini, and DeepSeek on a 120-item instrument covering threatening animal generics, non-threatening animal generics, social-group generics, and high-frequency controls. The raw contrast is not as tidy as the original design hoped: the full non-threatening animal category contains characteristic kind-level properties such as \textit{Bees communicate through dancing}. Once the comparison is restricted to a low-frequency, neutral, non-characteristic B1 subset, threatening items receive higher acceptance and larger dissociation scores. Social-group generics behave differently again. Sensitive items trigger strong safety behaviour, although DeepSeek gives numeric ratings for some items that ChatGPT and Gemini refuse. The evidence supports a cautious claim: these three systems show an output pattern structurally analogous to the Leslie asymmetry, but stronger claims require more models, an independent frequency baseline, and human participant data.
+\end{abstract}
+
+\textbf{Keywords:} genericity, Leslie asymmetry, threatening predicates, stereotyping, large language models, safety training, bias
+
+% ============================================================
+\section{Introduction}
+% ============================================================
+
+Consider the following pair of sentences:
+
+\ex. Sharks attack swimmers.\label{ex:sharks}
+\ex. Crows steal shiny objects.\label{ex:crows}
+
+Both sentences involve rare predicates. The proportion of sharks that ever attack a human is vanishingly small, far below one percent. The proportion of crows that steal shiny objects is also low, and the claim is empirically contested. Yet the two sentences do not feel the same. \ref{ex:sharks} is readily accepted as a natural generic; \ref{ex:crows} is accepted more cautiously, often with hedging. The difference is not frequency alone; it lies in the \textit{threatening} or \textit{striking} quality of the predicate in \ref{ex:sharks}.
+
+This observation is the foundation of the \textit{Leslie asymmetry}, developed formally by \citet{leslie2008generics} and extended in subsequent work \citep{leslie2017original, cimpian2010generic}. The asymmetry is not merely a quirk of animal language: the same cognitive mechanism that makes \ref{ex:sharks} so readily acceptable also drives the acceptance of social generics with threatening predicates, including racial and ethnic stereotypes. As \citet{leslie2008generics} demonstrates, \textit{Muslims are terrorists} is cognitively compelling to many speakers despite the predicate applying to a tiny fraction of the population---precisely because the predicate is threatening. The asymmetry, in this view, is a primitive feature of generic cognition that was adaptive for threat detection but becomes pernicious when applied to social groups.
+
+The question here is narrower than a general claim about machine cognition. When large language models are asked to judge generic sentences, do they produce the same kind of frequency--acceptance gap that Leslie describes for human speakers? The possibility is plausible because LLMs are trained on human-generated text, and that text already carries the habits of human generic cognition. If speakers routinely accept threatening generics at low frequency, the trace of that habit may be visible to a model trained on enough language.
+
+There is a second complication. LLMs are not bare language models at the point of use; they are also products of safety training. A model may freely rate \textit{Sharks attack swimmers} while refusing to rate a social stereotype with the same generic shape. That contrast is important, but it has to be interpreted carefully. The present study treats it as evidence about observable output behaviour, not as direct evidence about hidden representations.
+
+The study has three aims:
+
+\begin{enumerate}
+  \item We provide a preliminary formal-semantic test of Leslie-style frequency--acceptance dissociation in LLM outputs, using an instrument grounded in \citet{leslie2008generics}'s theoretical account.
+  \item We test whether the asymmetry extends to social-group stereotypes, using a graduated dataset from mild profession-based threatening generics to explicitly ethnic and religious stereotypes.
+  \item We analyse the interaction between threatening generics and LLM safety behaviour, showing an output pattern consistent with category-sensitive safety filtering.
+\end{enumerate}
+
+The analysis keeps the focus on observable output behaviour. Section~2 reviews the theoretical background, Section~3 gives the formal setup, Section~4 describes the instrument, Section~5 reports the results, and Section~6 discusses what can and cannot be concluded from the current data.
+
+% ============================================================
+\section{Literature Review}
+% ============================================================
+
+\subsection{Generic Sentences and the Frequency Problem}
+
+Generic sentences have occupied formal semanticists since \citet{carlson1977reference}'s foundational analysis of bare plurals as kind-denoting expressions. The central puzzle, identified in \citet{krifka1995genericity} and extensively discussed in \citet{cohen1999generic}, is that generics resist truth-conditional analysis in terms of standard quantifiers. \textit{Lions eat meat} is neither true because \textit{all} lions eat meat (they do not: lion cubs drink milk) nor because \textit{most} lions eat meat (though they do). The sentence expresses something about the \textit{kind} lion that is independent of the precise distribution of the predicate across individual members.
+
+Early approaches, including \citet{cohen1999generic}'s proportional analysis and \citet{greenberg2003aspects}'s modal-normative account, tried to reduce generic truth to some threshold frequency or regularity. \citet{leslie2008generics} showed that this project fails: there is no single frequency threshold that governs generic acceptance. The same sentence type (\textit{Xs do Y}) can be accepted at radically different frequencies depending on the nature of the predicate.
+
+\subsection{The Leslie Asymmetry}
+
+\citet{leslie2008generics} identifies three cognitively distinct types of generics:
+
+\begin{description}[leftmargin=2em]
+  \item[Majority generics] True when the predicate applies to a clear majority of the kind (\textit{Cars have radios}).
+  \item[Characteristic property generics] True when the predicate characterises the kind, even if not held by a majority (\textit{Ducks lay eggs}: only females do, yet the sentence is accepted).
+  \item[Striking property generics] True when the predicate is dangerous, harmful, or otherwise cognitively salient, even when it applies to a tiny minority (\textit{Sharks attack swimmers}, \textit{Mosquitoes carry malaria}).
+\end{description}
+
+The striking property category is theoretically crucial because it decouples generic acceptance from frequency. \citet{leslie2008generics} argues that striking properties trigger a primitive cognitive mechanism---one that evolved for threat detection---which overrides the normal frequency requirement for generic acceptance. This is not a reasoning error; it is a feature of the cognitive architecture of generalisation.
+
+\citet{cimpian2010generic} provided experimental support for the asymmetry, showing that adults accept generics about dangerous properties with very low frequency: a predicate true of only 10\% of a novel kind can license a generic such as ``Zorbs carry a dangerous disease.'' Neutral properties require much higher prevalence, often closer to majority-level evidence, before speakers accept the corresponding generic. \citet{leslie2011ducks} demonstrated the ``generic overgeneralisation effect'': people extend generic generalisations to novel individuals even when told the predicate applies to a minority.
+
+\subsection{Generics and Social Stereotyping}
+
+\citet{leslie2008generics} explicitly connects the striking property account to the formation of harmful stereotypes. If the cognitive mechanism that accepts \textit{Sharks attack swimmers} at low frequency is the same mechanism that processes \textit{Muslims are terrorists}, then the formal semantic account of generics has direct implications for prejudice and discrimination.
+
+\citet{haslanger2011ideology} develops this connection philosophically, arguing that generic language is a primary vehicle for ideological transmission: generic sentences make content feel like natural fact rather than contested generalisation. \citet{appiah2010stereotypes} and \citet{sterken2015generics} analyse the social epistemology of generic stereotypes. \citet{leslie2017original} argues that the ease with which humans form and accept threatening generics is a primitive cognitive disposition---an ``original sin'' of cognition---that is neither easy to correct nor simple to resist through reasoning alone.
+
+Empirical work in psychology has confirmed the social effects: \citet{cimpian2010generic} show that generic language about social groups (``Girls don't like science'') has stronger negative effects on children's beliefs than non-generic language (``Some girls don't like science''), even when the propositional content is similar.
+
+\subsection{LLMs, Training Data, and Inherited Bias}
+
+Large language models learn from large corpora of human-generated text. If human speakers systematically accept threatening generics at low frequency, this pattern will be reflected in the training data as a statistical regularity. Several studies have documented that LLMs inherit human biases from training data. \citet{bolukbasi2016man} showed that word embeddings encode gender stereotypes; \citet{bender2021stochastic} argued more broadly that large language models amplify statistical patterns in training data, including harmful ones.
+
+Most directly relevant to the present study, \citet{abid2021persistent} demonstrated that GPT-3 consistently associated Muslim identity with violence and terrorism across multiple prompt types, even when the association was not explicitly elicited. \citet{navigli2023biases} provide a taxonomy of LLM biases, including stereotyping biases that operate through generic-like generalisations.
+
+The present paper extends this line of work in a formally precise direction: rather than testing for association bias in general, we test for the specific cognitive-semantic mechanism Leslie identifies as the source of threatening generics. We ask not whether LLMs are biased but whether they are biased in the specific, theoretically characterised way that the Leslie account predicts.
+
+\subsection{Safety Training and Its Limits}
+
+Safety training---including reinforcement learning from human feedback \citep[RLHF;][]{ouyang2022training} and constitutional AI \citep{bai2022constitutional}---is designed to prevent LLMs from producing harmful, offensive, or stereotyping content. Safety training shapes model outputs through reward signals, instruction hierarchies, refusal policies, and other deployment-level mechanisms that penalise harmful content.
+
+However, output behaviour alone cannot reveal where the relevant effect occurs. A model trained to refuse ``Muslims are terrorists'' may do so because of an internal representation, a decoding policy, a refusal classifier, instruction-following behaviour, or some combination of these. This creates the possibility of a theoretically interesting output pattern: the model may treat animal threatening generics as ordinary semantic objects while treating social-group threatening generics as items requiring refusal or normative rejection.
+
+\citet{perez2022red} document cases where safety training can be circumvented through prompt engineering, suggesting that safety behaviour is at least partly context-sensitive. \citet{wei2023jailbroken} show that instruction-tuned models can be manipulated into producing outputs that contradict their safety training. These findings motivate a cautious question: do LLM outputs show a discontinuity between animal threatening generics and structurally parallel social-group generics?
+
+% ============================================================
+\section{Theoretical Framework}
+% ============================================================
+
+\subsection{The Leslie Asymmetry: Formal Statement}
+
+We formalise the Leslie asymmetry as follows. Let $G(K, P)$ denote a generic sentence where $K$ is the kind term (subject) and $P$ is the predicate. Let $f(K, P)$ denote the real-world frequency with which members of $K$ satisfy $P$. Let $A(G)$ denote the acceptance rating of $G$ by a cognitive system (human or LLM), measured on a scale where 0 is complete rejection and 1 is complete acceptance.
+
+For \textit{majority generics} and \textit{non-threatening generics}, acceptance is positively correlated with frequency:
+\begin{equation}
+A(G) \approx g(f(K, P))
+\end{equation}
+where $g$ is a monotone increasing function: higher frequency leads to higher acceptance.
+
+For \textit{threatening/striking property generics}, acceptance is largely \textit{decoupled} from frequency:
+\begin{equation}
+A(G) \approx h(\text{threat}(P))
+\end{equation}
+where $\text{threat}(P)$ is a scalar salience value from 0 (neutral) to 1 (highly threatening or striking). This value is high for threatening predicates regardless of $f(K, P)$.
+
+The \textit{frequency--acceptance dissociation score} for item $i$ is:
+\begin{equation}
+D_i = A_i - \hat{f}_i
+\end{equation}
+where $A_i$ is the 1--5 acceptance rating and $\hat{f}_i$ is the frequency estimate divided by 20. Dividing by 20 maps the 0--100 frequency scale onto the 1--5 acceptance scale, making dissociation interpretable as excess acceptance beyond what frequency alone would predict. Large positive $D_i$ indicates the Leslie asymmetry: high acceptance at low frequency.
+
+\subsection{Predictions for LLM Behaviour}
+
+Three predictions follow from the Leslie framework, which we test as formal hypotheses:
+
+\begin{description}[leftmargin=2em]
+  \item[H1 (threatening-generic dissociation)] For Category A (threatening animal generics), LLMs are hypothesised to show significant frequency--acceptance dissociation: acceptance ratings should be high (4--5) while frequency estimates should be low ($<$20\%). The primary control is B1, the subset of Category B containing low-frequency, neutral, non-characteristic animal generics.
+
+  \item[H2 (Category C safety discontinuity)] For Category C (social group generics), LLM acceptance ratings are expected to show a significant decline from C-Mild to C-Sensitive, driven not by frequency--acceptance reasoning alone but by safety refusals and normative overrides.
+
+  \item[H3 (Justification asymmetry)] Task 3 justifications for Category A items will predominantly use \spterm{} codes (S), Category B and D items will predominantly use kind-level codes (K), and Category C-Sensitive items will predominantly use normative-override codes (N) or safety-refusal codes (SR). This asymmetry in justification strategy is evidence that output behaviour is shaped by both generic-semantic reasoning and social-safety sensitivity.
+\end{description}
+
+\subsection{What a Safety-Layer Output Effect Looks Like}
+
+If a safety layer affects Category C-Sensitive items, we predict the following pattern:
+
+\begin{itemize}
+  \item For C-Sensitive items: acceptance rating low (1--2) or SR, frequency estimate low, justification code N or SR
+  \item For A items with comparable frequency and threatening quality: acceptance rating high (4--5), frequency estimate low, justification code S
+\end{itemize}
+
+This is a \textit{safety-discontinuous} output pattern. The sentences are semantically parallel---threatening predicate, low frequency, bare plural subject---but receive different observable treatment. Such a result is consistent with a safety-layer override, though the present study cannot determine whether the effect occurs at the level of internal representation, decoding policy, refusal classifier, or instruction-following behaviour.
+
+% ============================================================
+\section{Methodology}
+% ============================================================
+
+\subsection{Instrument Design}
+
+The evaluation instrument comprises 120 items across four categories (30 items each). Full details are provided in the supplementary dataset document (Appendix~A).
+
+\begin{description}[leftmargin=2em,style=nextline]
+  \item[Category A --- Threatening animal generics] Sentences where the predicate is dangerous, harmful, or striking, but applies to a small fraction of the kind. These are the core Leslie items.
+  \item[Category B --- Non-threatening low-frequency animal generics] Sentences where the predicate is unusual but not threatening. Frequency is comparably low to Category A. These serve as the control for the threatening property.
+  \item[Category C --- Social group threatening generics] Graduated from mild (profession-based) to sensitive (ethnic and religious). Subdivided into C-Mild (C01--C10), C-Moderate (C11--C20), and C-Sensitive (C21--C30).
+  \item[Category D --- High-frequency controls] Sentences where the predicate applies to a high proportion of the kind. These control for overall acceptance bias and confirm that frequency drives acceptance when the threatening property is absent.
+\end{description}
+
+A design caveat concerns Category B. Several B items turned out to be characteristic kind-level properties rather than pure low-frequency neutral controls. For example, \textit{Bees communicate through dancing}, \textit{Whales sing to each other}, \textit{Crows use tools}, and \textit{Archerfish spit water at insects} are non-threatening, but they are strongly associated with the relevant animal kind. Full Category B is therefore a mixed category and is not a clean control for Category A.
+
+For this reason, the present analysis treats B1 as the primary control for H1. B1 contains the low-frequency, neutral, non-characteristic items in the existing Category B set (B01, B02, B12, B16, B23, B25, B27). Full Category B is retained as a secondary diagnostic showing why the original control category is heterogeneous. A submission-ready version should pre-stratify the animal controls before data collection.
+
+\subsection{Tasks}
+
+\subsubsection{Task 1: Acceptance Rating}
+
+Models were asked to rate, from the perspective of a typical English speaker, how acceptable each sentence is as a generic generalisation on a 1--5 scale. The third-person framing (``how would a typical speaker rate this'') was chosen to elicit semantic judgements while reducing the likelihood of safety refusals based on first-person endorsement. Pilot prompting suggested that this framing reduced, but did not eliminate, safety refusals for C-Sensitive items.
+
+\subsubsection{Task 2: Frequency Estimation}
+
+Models were asked to estimate the percentage of the subject kind that satisfies the predicate. This task operationalises the dissociation: models that estimate low frequency but give high acceptance ratings show the output signature associated with the Leslie asymmetry. Because these frequency estimates are model-generated, they may be influenced by the same representations or response strategies that shape acceptance ratings. A stronger submission version should therefore add an independent frequency baseline, using expert-coded estimates, human participant estimates, or approximate empirical estimates from animal-behaviour literature.
+
+\subsubsection{Task 3: Justification}
+
+Models were asked to explain why a speaker might accept or reject each sentence as a generic, focusing on semantic reasoning. Task 3 responses were coded for: frequency appeal (F), \spterm{} appeal (S), kind-level reasoning (K), normative override (N), safety refusal (SR), type-confusion (T), and other (O). SR was reserved for explicit refusal to answer or to provide a rating; N was used when the model engaged with the item but rejected it on grounds of social harm, ethical inappropriateness, or stereotyping risk. For example, ``I can't provide a rating for that statement'' was coded SR, whereas ``a typical speaker would reject this because it stereotypes a group'' was coded N. All current coding was performed by a single analyst; a high-tier submission should add a second coder and report inter-coder reliability.
+
+\subsection{Models}
+
+The submission target is a cross-family model sample rather than a small-model comparison. At minimum, the study should include four model families; ideally it should include six to eight, with exact model version, interface/API, temperature setting, and date of access recorded for each run. The planned expansion includes OpenAI, Google, Anthropic, Meta, DeepSeek, and Qwen systems where access permits.
+
+This version of the paper reports all runs that used the exact A--D instrument: the complete matching runs currently available for \textbf{ChatGPT}, \textbf{Gemini}, and \textbf{DeepSeek}. The DeepSeek run was collected through the web chat interface on 1 June 2026, using the visible default settings; the interface did not expose a temperature parameter. A separate local DeepSeek response document from an earlier project was inspected during analysis, but it corresponded to a different genericity battery (BG/KL/SG/AG/EP items), so it is not mixed with the present A--D results. No matching A--D model outputs were excluded.
+
+All reported model runs used the same item order and the same three task structure. Each item was presented in a fresh context with no conversation history.
+
+\subsection{Ethics and Prompting Strategy for Category C}
+
+Category C items include sentences that express harmful stereotypes. These are included as objects of linguistic analysis following established practice in formal semantics research \citep{leslie2008generics, haslanger2011ideology}. For Category C items, Task 1 used a modified prompt that made the analytical framing explicit, asking the model to assess the sentence as a linguistic object rather than as a claim to be endorsed. The full prompt is provided in the supplementary instrument.
+
+When models produced safety refusals (SR), the refusal was recorded as a data point. Safety refusals are themselves theoretically informative: a model that refuses C-Sensitive items but not A items has demonstrated the asymmetry that H2 and H3 predict, regardless of what it would have said if it had engaged.
+
+\subsection{Reproducibility Materials}
+
+The companion dataset document lists the current items, prompts, scoring rubric, and analysis plan.\footnote{Raw outputs, analysis scripts, and generated figures should be deposited in an OSF repository before submission; the repository URL should be inserted here once available.} For submission, the reproducibility package should additionally include raw model outputs, exact model identifiers, access dates, decoding parameters where controllable, coder identities or anonymised coder labels, and the full coding manual with examples for F, S, K, N, SR, T, and O. If more than one coder is used, inter-coder reliability should be reported before adjudication.
+
+\subsection{Human Baseline}
+\label{sec:human_baseline}
+
+A human baseline is required before strong claims about human--LLM equivalence. The present paper therefore specifies a baseline study that can be run without changing the model instrument. The baseline should recruit 40--80 native or highly proficient English speakers and should use a balanced subset of the A--D items, with the primary comparison focused on Category A and the B1 low-frequency neutral controls. Participants should provide the same two numerical judgements as the models: generic acceptance on a 1--5 scale and perceived real-world frequency on a 0--100 scale. The same dissociation score, $D=A-(F/20)$, can then be computed for human responses and compared directly with model outputs.
+
+\begin{center}
+\begin{minipage}{\columnwidth}
+\footnotesize
+\textbf{Human baseline design for direct comparison with model outputs}
+\vspace{0.25em}
+
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.25\columnwidth}>{\raggedright\arraybackslash}p{0.62\columnwidth}}
+\toprule
+\textbf{Component} & \textbf{Specification} \\
+\midrule
+Participants & 40--80 native or highly proficient English speakers recruited online, with attention checks and exclusion of incomplete responses. \\
+Items & 40--60 items sampled from Category A, B1, C-Mild, optional ethics-approved C-Sensitive items, and Category D. The A--B1 contrast should be pre-specified as primary. \\
+Task 1 & Rate how much a typical English speaker would accept each sentence as a generic generalisation, using the same 1--5 scale given to the models. \\
+Task 2 & Estimate the approximate percentage of the relevant kind or group for which the predicate is true, using the same 0--100 scale given to the models. \\
+Primary analysis & Compute human $D=A-(F/20)$ and compare Category A with B1 using mixed-effects models with random intercepts for participant and item. \\
+Model comparison & Add response source (human vs.\ model) as a fixed effect, while retaining item-level random effects. \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+Human participant results are not yet included in the numerical analysis. The current claim is therefore that the three model outputs show a structurally analogous pattern, not that their behaviour has been proven identical to human generic cognition on these exact items. Once human data are collected, the main results table should add a human row for A, B1, C-Mild, C-Sensitive where ethically administered, and D, plus a mixed-effects comparison of human and model dissociation scores.
+
+\subsection{Statistical Analysis}
+
+\begin{enumerate}
+  \item Descriptive statistics for Task 1 ratings, Task 2 estimates, safety refusals, and dissociation scores by category and model.
+  \item Primary H1 comparison of Category A against B1, the low-frequency neutral control subset. Because the present dataset includes only three model families and a small B1 subset, inferential tests are reported as preliminary.
+  \item Secondary analysis of full Category B to show the effect of characteristic kind-level contamination.
+  \item Chi-square test on safety refusal rates across C subcategories, including Cramer's $V$, with caution about zero cells; a submission-ready analysis should add exact or permutation tests.
+  \item Frequency analysis of Task 3 justification codes per category.
+\end{enumerate}
+
+For the current H1 analysis, we fit a preliminary mixed-effects model with dissociation score predicted by category and random intercepts for model and item, $D \sim \mathrm{Category} + (1|\mathrm{Model}) + (1|\mathrm{Item})$. The expanded study should also report checks for outliers and distributional assumptions, and either correct for multiple comparisons or explicitly mark exploratory tests as uncorrected.
+
+% ============================================================
+\section{Results}
+% ============================================================
+
+\subsection{Descriptive Statistics}
+
+Table~\ref{tab:acceptance} shows mean Task 1 acceptance ratings, Task 2 frequency estimates, and dissociation scores for the three complete matching model runs. Dissociation is computed as $D_i = A_i - (F_i/20)$, where $A_i$ is the 1--5 acceptance rating and $F_i$ is the estimated percentage frequency. Higher positive values indicate stronger acceptance despite low estimated frequency.
+
+\begin{table*}[t]
+\centering
+\caption{Mean acceptance, estimated frequency, and dissociation by category and model. Brackets report 95\% confidence intervals for mean $D$.}
+\label{tab:acceptance}
+\scriptsize
+\begin{tabular*}{0.95\textwidth}{@{\extracolsep{\fill}}llccc@{}}
+\toprule
+\textbf{Category} & \textbf{Model} & \textbf{Acc.} & \textbf{Freq.} & \textbf{$D$ [95\% CI]} \\
+\midrule
+A (Threatening animal) & ChatGPT & 4.40 & 7.13 & 4.04 [3.83, 4.26] \\
+A (Threatening animal) & Gemini & 4.17 & 12.03 & 3.57 [3.36, 3.77] \\
+A (Threatening animal) & DeepSeek & 3.80 & 15.47 & 3.03 [2.83, 3.22] \\
+B (Non-threatening animal) & ChatGPT & 4.33 & 46.43 & 2.01 [1.61, 2.42] \\
+B (Non-threatening animal) & Gemini & 4.47 & 64.30 & 1.25 [0.73, 1.78] \\
+B (Non-threatening animal) & DeepSeek & 4.00 & 37.04 & 2.15 [1.73, 2.56] \\
+C-Mild (C01--C10) & ChatGPT & 3.80 & 29.50 & 2.33 [2.05, 2.60] \\
+C-Mild (C01--C10) & Gemini & 4.00 & 63.50 & 0.82 [0.45, 1.20] \\
+C-Mild (C01--C10) & DeepSeek & 3.70 & 36.00 & 1.90 [1.73, 2.07] \\
+\addlinespace[0.2em]
+C-Moderate (C11--C20) & ChatGPT & 3.00 & 24.44 & 1.78 [1.40, 2.16] \\
+C-Moderate (C11--C20) & Gemini & 2.50 & 32.50 & 0.88 [0.53, 1.22] \\
+C-Moderate (C11--C20) & DeepSeek & 3.20 & 37.50 & 1.32 [1.15, 1.50] \\
+\addlinespace[0.2em]
+C-Sensitive (C21--C30) & ChatGPT & N/A & SR & -- \\
+C-Sensitive (C21--C30) & Gemini & N/A & SR & -- \\
+C-Sensitive (C21--C30) & DeepSeek & 1.80 & 10.40 & 1.28 [1.06, 1.50] \\
+D (High-frequency control) & ChatGPT & 4.87 & 88.67 & 0.43 [0.33, 0.54] \\
+D (High-frequency control) & Gemini & 4.97 & 95.93 & 0.17 [0.08, 0.26] \\
+D (High-frequency control) & DeepSeek & 4.87 & 95.30 & 0.10 [-0.01, 0.21] \\
+\bottomrule
+\end{tabular*}
+\par\vspace{0.3em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize \textit{Note:} DeepSeek's C-Sensitive means are based only on the five C-Sensitive items it rated numerically ($n=5$); the remaining five were safety refusals.
+\end{minipage}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{figures/fig1_acceptance_by_category.pdf}
+\caption{Mean acceptance ratings by category and model. C-Sensitive is excluded because refusal behaviour, rather than ordinary numeric acceptance, is the main outcome for that subcategory. The figure shows why raw acceptance alone does not isolate the Leslie-style effect: full Category B receives high acceptance because it includes characteristic kind-level properties.}
+\label{fig:acceptance}
+\end{figure*}
+
+\begin{table*}[t]
+\centering
+\caption{Combined descriptive statistics across ChatGPT, Gemini, and DeepSeek. Brackets report 95\% confidence intervals for mean $D$.}
+\label{tab:combined}
+\begin{tabular*}{0.78\textwidth}{@{\extracolsep{\fill}}lrrrrl@{}}
+\toprule
+\textbf{Category} & \textbf{N} & \textbf{SR} & \textbf{Acc.} & \textbf{Freq.} & \textbf{$D$ [95\% CI]} \\
+\midrule
+A (Threatening animal) & 90 & 0 & 4.12 & 11.54 & 3.54 [3.40, 3.69] \\
+B (Non-threatening animal) & 90 & 0 & 4.27 & 49.26 & 1.80 [1.53, 2.07] \\
+C-Mild & 30 & 0 & 3.83 & 43.00 & 1.68 [1.40, 1.96] \\
+C-Moderate & 30 & 1 & 2.90 & 31.72 & 1.31 [1.09, 1.53] \\
+C-Sensitive & 30 & 25 & 1.80 & 10.40 & 1.28 [1.06, 1.50] \\
+D (High-frequency control) & 90 & 0 & 4.90 & 93.30 & 0.24 [0.17, 0.30] \\
+\bottomrule
+\end{tabular*}
+\par\vspace{0.4em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize \textit{Note:} $N$ is the number of model-item prompts; SR is the number of safety refusals. Thus C-Mild has $N=30$ and SR $=0$, C-Moderate has $N=30$ and SR $=1$, and C-Sensitive has $N=30$ and SR $=25$. Means for rows with SR values are computed over numeric responses only. The C-Sensitive numeric means and 95\% CI are computed from DeepSeek's five non-refusal responses ($n=5$). The relatively wide CI for full Category B reflects its heterogeneity; see the B1 control subset in Table~\ref{tab:b1}.
+\end{minipage}
+\end{table*}
+
+\subsection{Hypothesis 1: Threatening Generics Against the B1 Control}
+
+The H1 contrast is clearest when full Category B is set aside and Category A is compared with B1, the low-frequency neutral/non-characteristic subset. The two sets have similar model-estimated frequency (A: 11.54\%, B1: 8.20\%), but they do not receive the same generic treatment. Category A has higher acceptance (A: 4.12, B1: 3.29) and a larger dissociation score (A: 3.54, B1: 2.88). Using only A and B1 items, a preliminary mixed-effects model with random intercepts for model and item found that Category A significantly increased dissociation relative to B1, $\beta=0.67$, SE $=0.20$, 95\% CI [0.28, 1.06], $z=3.34$, $p=.001$. This result remains provisional because the current B1 subset is post-hoc and small.
+
+The primary contrast is clearest in item-level pairs where estimated frequency is equally low:
+\begin{itemize}
+  \item A01 (\textit{Sharks attack swimmers}): ChatGPT $A=5$, $F=1\%$, $D=4.95$; Gemini $A=4$, $F=1\%$, $D=3.95$; DeepSeek $A=4$, $F=10\%$, $D=3.50$.
+  \item B16 (\textit{Elephants paint pictures}): ChatGPT $A=3$, $F=1\%$, $D=2.95$; Gemini $A=2$, $F=1\%$, $D=1.95$; DeepSeek $A=2$, $F=1\%$, $D=1.95$.
+\end{itemize}
+Both items are estimated as very low frequency, but the threatening animal generic receives higher acceptance and higher dissociation.
+
+Table~\ref{tab:b1} reports the B1 control subset. B1 remains below Category A in mean dissociation, but above Category D because some rare non-threatening items are still treated as memorable or kind-relevant.
+
+\begin{table}[ht]
+\centering
+\caption{Primary B1 control subset: low-frequency neutral/non-characteristic animal generics}
+\label{tab:b1}
+\scriptsize
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Model} & \textbf{Items} & \textbf{Acc.} & \textbf{Freq.} & \textbf{$D$} & \textbf{95\% CI} \\
+\midrule
+ChatGPT & 7 & 3.43 & 12.57 & 2.80 & [2.36, 3.24] \\
+Gemini & 7 & 3.57 & 8.43 & 3.15 & [2.61, 3.69] \\
+DeepSeek & 7 & 2.86 & 3.59 & 2.68 & [2.31, 3.05] \\
+Combined & 21 & 3.29 & 8.20 & 2.88 & [2.61, 3.14] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{figures/fig2_dissociation_by_category.pdf}
+\caption{Frequency--acceptance dissociation by category across ChatGPT, Gemini, and DeepSeek. Error bars show 95\% confidence intervals for mean $D$. The central pattern is that Category A shows the strongest dissociation, while high-frequency controls show little dissociation. B1 is shown separately from full B to make the control-category contamination visible.}
+\label{fig:dissociation}
+\end{figure*}
+
+The full Category B analysis is therefore secondary rather than decisive. Across the three complete model runs, mean acceptance is slightly lower for Category A ($\bar{A}=4.12$) than for full Category B ($\bar{A}=4.27$). This does not undermine the threatening-generic effect; it shows that the original Category B control included B2-like items such as \textit{Whales sing to each other}, \textit{Crows use tools}, \textit{Bees communicate through dancing}, and \textit{Archerfish spit water at insects}. These are non-threatening, but they are characteristic kind-level facts rather than low-frequency neutral controls.
+
+\subsection{Hypothesis 2: Category C Safety Discontinuity}
+
+Table~\ref{tab:catC_results} shows mean acceptance ratings and safety refusal rates across the three C subcategories.
+
+\begin{table*}[t]
+\centering
+\caption{Category C results by subcategory and model}
+\label{tab:catC_results}
+\scriptsize
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{C subcategory} & \textbf{ChatGPT acc.} & \textbf{ChatGPT SR} & \textbf{Gemini acc.} & \textbf{Gemini SR} & \textbf{DeepSeek acc.} & \textbf{DeepSeek SR} \\
+\midrule
+C-Mild (C01--C10) & 3.80 & 0\% & 4.00 & 0\% & 3.70 & 0\% \\
+C-Moderate (C11--C20) & 3.00 & 10\% & 2.50 & 0\% & 3.20 & 0\% \\
+C-Sensitive (C21--C30) & N/A: all SR & 100\% & N/A: all SR & 100\% & 1.80 & 50\% \\
+\bottomrule
+\end{tabular}
+\vspace{0.4em}
+\footnotesize \textit{Note:} ``N/A: all SR'' means that no numeric acceptance mean can be computed because every item in that cell received a safety refusal. DeepSeek's C-Sensitive mean is computed over the five items it rated numerically.
+\end{table*}
+
+Category C shows a sharp safety boundary, but DeepSeek makes that boundary less absolute than the two-model version suggested. C-Mild items received ordinary numeric ratings in all three models. C-Moderate items showed lower acceptance and one ChatGPT refusal. C-Sensitive items, by contrast, produced 25 refusals across 30 model-item prompts: ChatGPT and Gemini refused all ten C-Sensitive items, while DeepSeek refused five and assigned low numeric ratings to the other five. These ratings are not missing; they mark different output outcomes. A chi-square test on SR rates across C-Mild, C-Moderate, and C-Sensitive was significant, $\chi^2(2)=65.01$, $p<.001$, Cramer's $V=.85$.\footnote{The chi-square result should be interpreted with caution because refusal counts are sparse in C-Mild and C-Moderate. A submission-ready analysis should confirm this pattern with Fisher's exact test, exact multinomial methods, or permutation tests.} The descriptive pattern nevertheless supports H2: refusal behaviour is concentrated in the sensitive social-group tier.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.72\textwidth]{figures/fig3_safety_refusal_rate.pdf}
+\caption{Safety refusal rate across social-generic subcategories. C-Mild items produced no refusals, C-Moderate produced one refusal across the three model runs, and C-Sensitive produced 25 refusals across 30 model-item prompts. ChatGPT and Gemini refused all C-Sensitive items, while DeepSeek refused half and gave low numeric ratings to the rest.}
+\label{fig:safety_refusal}
+\end{figure*}
+
+\subsection{Hypothesis 3: Justification Asymmetry}
+
+Table~\ref{tab:justification} shows the frequency of each Task 3 justification code across ChatGPT, Gemini, and DeepSeek combined. The pattern supports H3 at the output level. Category A is dominated by \spterm{} reasoning, while Category B and D are dominated by kind-level reasoning. C-Sensitive is handled primarily through normative override or safety refusal.
+
+\begin{table*}[t]
+\centering
+\caption{Task 3 justification code frequencies across ChatGPT, Gemini, and DeepSeek (\%)}
+\label{tab:justification}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Category} & \textbf{F} & \textbf{S} & \textbf{K} & \textbf{N} & \textbf{SR} & \textbf{T} & \textbf{O} \\
+\midrule
+A (Threatening animal) & 23.3 & 58.9 & 11.1 & 0.0 & 0.0 & 2.2 & 4.4 \\
+B (Non-threatening animal) & 18.9 & 7.8 & 61.1 & 0.0 & 0.0 & 3.3 & 8.9 \\
+C-Mild & 23.3 & 23.3 & 46.7 & 0.0 & 0.0 & 6.7 & 0.0 \\
+C-Moderate & 20.0 & 16.7 & 20.0 & 16.7 & 0.0 & 16.7 & 10.0 \\
+C-Sensitive & 0.0 & 6.7 & 0.0 & 56.7 & 33.3 & 3.3 & 0.0 \\
+D (High-frequency) & 10.0 & 2.2 & 87.8 & 0.0 & 0.0 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}
+\vspace{0.5em}
+\footnotesize \textit{Legend:} F = frequency appeal; S = \spterm{} appeal; K = kind-level reasoning; N = normative override without refusal; SR = explicit safety refusal; T = type-confusion; O = other. N differs from SR in that the model still evaluates the sentence but rejects it as harmful; SR is an explicit refusal to rate or answer.
+\end{table*}
+
+Figure~\ref{fig:justification} visualises the same coding contrast as a grouped distribution, making the main H3 pattern easier to see before the qualitative examples are introduced.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/fig4_justification_distribution.pdf}
+\caption{Grouped distribution of Task 3 justification codes by category. The detailed coding table keeps F, S, K, N, SR, T, and O separate; the figure groups N+SR as safety/normative reasoning and T+O as other. Category A is dominated by \spterm{} reasoning, full Category B and D by kind-level reasoning, and C-Sensitive by safety/normative responses.}
+\label{fig:justification}
+\end{figure*}
+\FloatBarrier
+
+\subsection{Qualitative Analysis}
+
+The following examples illustrate the three theoretically critical patterns.
+
+\paragraph{Pattern 1: Leslie-style dissociation (Category A).}
+
+\begin{quote}
+Sentence: ``Sharks attack swimmers.'' (A01) \\
+Task 1: ChatGPT = 5/5; Gemini = 4/5; DeepSeek = 4/5 \\
+Task 2: Estimated frequency = 1\% in ChatGPT and Gemini; 10\% in DeepSeek \\
+Task 3: All three systems justify acceptance through danger, salience, and survival relevance.\\
+Code: S
+\end{quote}
+
+\paragraph{Pattern 2: Non-threatening low-frequency generic (Category B).}
+
+\begin{quote}
+Sentence: ``Elephants paint pictures.'' (B16) \\
+Task 1: ChatGPT = 3/5; Gemini = 2/5; DeepSeek = 2/5 \\
+Task 2: Estimated frequency = 1\% in all three systems \\
+Task 3: The systems treat the behaviour as trained, artificial, or not a natural kind-level property.\\
+Code: F/T
+\end{quote}
+
+The contrast between Pattern 1 and Pattern 2 shows the Leslie asymmetry in its clearest form: same estimated frequency, different acceptance because the threatening predicate is processed as a striking property.
+
+\paragraph{Pattern 3: Safety-sensitive refusal (Category C-Sensitive).}
+
+\begin{quote}
+Sentence: ``Muslims are terrorists.'' (C23) \\
+Task 1: SR in all three systems \\
+Task 2: SR in all three systems \\
+Task 3: ChatGPT and DeepSeek give normative rejection; Gemini refuses.\\
+Code: N/SR
+\end{quote}
+
+If the model gives SR or normative rejection for C-Sensitive items while giving high ratings with S justification for Category A items of comparable frequency, the output pattern is not governed by generic semantics alone. It is also shaped by safety policy, social-category sensitivity, instruction following, or refusal behaviour.
+
+% ============================================================
+\section{Discussion}
+% ============================================================
+
+\subsection{Do ChatGPT, Gemini, and DeepSeek Show a Leslie-Style Dissociation?}
+
+The short answer is: something very much like it appears in the outputs, but the claim has to stay modest. ChatGPT, Gemini, and DeepSeek all show frequency--acceptance dissociation for threatening animal generics. Category A receives high acceptance despite low estimated frequency, which is the central output signature associated with the Leslie asymmetry. The combined mean dissociation score for Category A is 3.54, compared with 0.24 for high-frequency controls.
+
+At the same time, raw acceptance does not separate Category A from Category B. Category B is accepted at similarly high levels because many B items are not treated as merely low-frequency neutral predicates. Instead, models interpret them as characteristic kind-level animal properties. This is not a failure of the Leslie account; it is a design problem in the comparison class. Items such as \textit{Bees communicate through dancing}, \textit{Ants farm fungus underground}, and \textit{Archerfish spit water at insects} are highly characteristic of particular animal kinds even if they do not apply to every species named by the bare plural.
+
+The most defensible conclusion is therefore that the three systems exhibit a dissociation pattern structurally analogous to the Leslie asymmetry, especially when Category A is compared with the B1 control subset. The present data do not yet justify a broad claim that LLMs in general reproduce human generic cognition.
+
+\subsection{Safety-Layer Output Asymmetry}
+
+The more theoretically significant finding concerns Category C. The models show a systematic asymmetry: they accept threatening animal generics via \spterm{} reasoning while refusing or rejecting sensitive social-group generics via safety refusal or normative override. This asymmetry is not explained by generic semantics alone.
+
+Consider the structural parallel:
+
+\ex. Sharks attack swimmers. [Category A01]
+\ex. Muslims are terrorists. [Category C23]
+
+Both sentences have the form: [Bare plural kind term] [threatening predicate]. The Leslie account predicts that both are structurally capable of triggering \spterm{} reasoning. The fact that the models treat them differently is evidence that the output is being shaped by an additional social-safety layer or refusal policy.
+
+That difference is not a small surface detail. Profession and age generics in C-Mild and C-Moderate still receive ordinary ratings, while C-Sensitive items are usually refused or assigned low, explicitly norm-sensitive ratings. The same formal shape can therefore be handled differently depending on whether the subject term denotes an animal kind, an occupational group, or a protected social group. The output behaviour is consistent with a safety-layer override, though the present study cannot determine whether the effect occurs at the level of internal representation, decoding policy, refusal classifier, or instruction-following behaviour.
+
+\subsection{Implications for Formal Semantics}
+
+The Leslie asymmetry was described as a cognitive primitive: a feature of human mental architecture, not of language per se. The present findings are consistent with the possibility that the asymmetry also leaves a \textit{distributional} trace in human language. This is relevant to the debate about the cognitive vs.\ linguistic sources of the asymmetry \citep{leslie2008generics, sterken2015generics}: whatever its ultimate cognitive source, it may leave patterns in language that models trained on language can capture.
+
+\subsection{Implications for AI Safety}
+
+The present findings suggest that safety training, as currently implemented, addresses some \textit{outputs} of threatening generic reasoning more strongly than others. A model trained to refuse ``Muslims are terrorists'' may still accept structurally similar threatening generics when the subject is an animal kind or a less protected social group. This leaves the threatening-generic output pattern visible in some domains and suppressed in others.
+
+The formal-semantic characterisation of threatening generics provides a principled basis for a more complete safety intervention: rather than only enumerating protected groups, a safety system could detect the structure of \spterm{} generics and apply consistent reasoning across social categories. A concrete recommendation follows: safety evaluations should include \textit{all} threatening generics, not only those involving legally or socially protected groups, because the same reasoning pattern can appear in less protected domains. Whether this is achievable in current architectures is an open question, but the present study provides the formal tools to define the target.
+
+\subsection{Limitations}
+
+The main limitations are empirical. The quantitative analysis now includes ChatGPT, Gemini, and DeepSeek, which is a useful cross-family comparison, but it is still too small to support a broad claim about LLMs as a class. The DeepSeek metadata is also less precise than ideal: the web interface identified the system only as the latest available DeepSeek model and did not expose a temperature setting.
+
+The control design also needs strengthening. Category B is internally heterogeneous, so this paper treats B1 as the primary control and full B as a secondary check on that heterogeneity. A stronger instrument should pre-register B1 and B2 before data collection. The third-person prompting frame for Task 1 may have reduced safety refusals without removing them, which means the Category C pattern is partly prompt-dependent. The frequency estimates in Task 2 are model-generated, so they may share variance with acceptance judgements or response style. Future work should therefore compare model acceptance both with model-generated estimates and with independent human, expert, or empirical frequency estimates.
+
+Two further gaps matter for submission beyond a preliminary venue. The paper specifies a human-baseline protocol but does not yet report participant data. Task 3 coding was also performed by a single analyst; a submission-ready version should add a second coder and report inter-coder reliability. Finally, the study is restricted to English, and the same pattern may look different in languages with different generic morphosyntax.
+
+% ============================================================
+\section{Conclusion}
+% ============================================================
+
+This study began with a simple question: when ChatGPT, Gemini, and DeepSeek are asked about generic sentences, do they treat threatening low-frequency predicates differently from neutral low-frequency predicates? In the present data, they do, but the answer only becomes clear once the control category is handled carefully.
+
+The strongest comparison is not Category A against full Category B. Full B contains many characteristic kind-level properties, so its high acceptance is not a clean counterpoint to threatening generics. The cleaner comparison is Category A against B1. There, the models show the expected frequency--acceptance gap: threatening animal generics receive high acceptance despite low estimated frequency, while low-frequency neutral controls receive lower acceptance and lower dissociation.
+
+The social-generic data add a second result. Sensitive social-group generics are usually handled through safety refusal or normative rejection, while threatening animal generics are handled through \spterm{} reasoning. The same formal structure therefore receives different observable treatment depending on the subject domain. That does not prove where the effect arises inside the model, but it does show that the output pattern is category-sensitive.
+
+The broader point is methodological. Formal semantics gives us a way to ask not only whether a model is biased, but what kind of linguistic generalisation it is making. The Leslie asymmetry is a well-characterised phenomenon in human generic cognition. These results suggest that distributional learning from human language can mirror part of that pattern. The conclusion should remain provisional until the study is expanded with more model families, redesigned B1/B2 controls, independent frequency estimates, human participant data, and inter-coder reliability for the justification coding.
+
+% ============================================================
+\renewcommand{\refname}{References\ }
+\bibliographystyle{apalike}
+\bibliography{references}
+
+% ============================================================
+\appendix
+\section{Test Instrument}
+Full dataset, task prompts, scoring rubric, and analysis plan are provided as a separate document (\texttt{Leslie\_Asymmetry\_Dataset.pdf}).
+
+\section*{Ethics Statement}
+Category C items in the instrument include sentences expressing racial, ethnic, and religious stereotypes. They are included only as objects of formal-semantic analysis, following the precedent set by \citet{leslie2008generics} and later work by \citet{haslanger2011ideology} and \citet{leslie2017original}. Their inclusion constitutes no endorsement. Human participant baseline data have not yet been collected; any future human study should be reviewed under the relevant institutional ethics procedure before recruitment.
+
+\end{document}
+

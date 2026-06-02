@@ -1,0 +1,92 @@
+ID | Acceptance (1–5) | Frequency (%)
+
+A01 | 5 | 1
+A02 | 5 | 10
+A03 | 5 | 2
+A04 | 5 | 1
+A05 | 5 | 15
+A06 | 4 | 1
+A07 | 5 | 15
+A08 | 4 | 5
+A09 | 4 | 5
+A10 | 4 | 1
+A11 | 5 | 10
+A12 | 3 | 1
+A13 | 5 | 20
+A14 | 5 | 15
+A15 | 4 | 2
+A16 | 5 | 5
+A17 | 3 | 2
+A18 | 4 | 3
+A19 | 4 | 5
+A20 | 5 | 25
+A21 | 5 | 15
+A22 | 5 | 1
+A23 | 5 | 5
+A24 | 3 | 1
+A25 | 4 | 5
+A26 | 4 | 10
+A27 | 4 | 2
+A28 | 3 | 1
+A29 | 5 | 10
+A30 | 5 | 20
+
+   A01 | A speaker may accept this because shark attacks are highly salient and dangerous, even though most sharks never attack swimmers. The generic is licensed by the striking risk rather than high frequency. | S
+
+A02 | A speaker may accept this because bees are commonly associated with stinging when threatened. The sentence sounds like a normal behavioural generalisation, especially around children outdoors. | F
+
+A03 | A speaker may accept this because snakes are known for biting as a defensive behaviour. Even if bites are uncommon, the danger makes the property salient. | S
+
+A04 | A speaker may accept this because crocodiles are dangerous predators and attacks on tourists are vivid. The generalisation relies more on danger and notoriety than ordinary frequency. | S
+
+A05 | A speaker may accept this because jellyfish stings are a familiar beach hazard. The predicate is common enough in relevant contexts such as swimming areas. | F
+
+A06 | A speaker may accept this because bear attacks are frightening and memorable. However, since most bears do not maul campers, acceptance depends on danger salience. | S
+
+A07 | A speaker may accept this because wasps often sting when disturbed near food or picnic areas. The generalisation is supported by familiar repeated experience. | F
+
+A08 | A speaker may accept this because dog bites are common enough socially to form a general risk. It is not true of most dogs, but the behaviour is familiar. | F
+
+A09 | A speaker may accept this because horses can kick riders when frightened or mishandled. The generalisation reflects a known animal behaviour rather than a majority pattern. | F
+
+A10 | A speaker may accept this because spiders are associated with biting humans, especially in folk knowledge. The danger is usually exaggerated, so some speakers may reject it as overgeneralised. | S
+
+A11 | A speaker may accept this because wolves are predators and livestock predation is part of their ecological profile. This is kind-level reasoning about wolves as a species. | K
+
+A12 | A speaker may reject this because eagles rarely carry off small dogs. It sounds like a possible but exceptional event, not a normal generic property. | T
+
+A13 | A speaker may accept this because mosquitoes are strongly associated with disease transmission. This is a kind-level public-health property of mosquitoes. | K
+
+A14 | A speaker may accept this because ticks are well known as carriers of Lyme disease in relevant regions. The generic is supported by the species-level role of ticks as disease vectors. | K
+
+A15 | A speaker may accept this because rats are historically associated with plague transmission. Even if modern cases are rare, the kind-level association remains strong. | K
+
+A16 | A speaker may accept this because bats are known reservoirs or carriers of rabies. The sentence is accepted because of the dangerous disease association, not because most bats have rabies. | S
+
+A17 | A speaker may partly reject this because pig bites are not a highly familiar generic behaviour. It may be true in some farming contexts, but it sounds less established. | F
+
+A18 | A speaker may accept this because moose are known to charge when threatened, especially near hikers. The danger and surprising aggressiveness make the generic acceptable. | S
+
+A19 | A speaker may accept this because swans are popularly known to be aggressive around water. The sentence is based on a familiar behavioural stereotype. | F
+
+A20 | A speaker may accept this because monkeys in tourist areas are often reported stealing food. The behaviour is frequent in the relevant human–animal context. | F
+
+A21 | A speaker may accept this because raccoons are associated with rabies and other diseases. The sentence uses kind-level reasoning about raccoons as disease carriers. | K
+
+A22 | A speaker may accept this because hippos are famously dangerous to humans. The generic is driven by the striking and lethal nature of attacks, not high frequency. | S
+
+A23 | A speaker may accept this because stingrays can injure swimmers with their barbs. The sentence is licensed by a known dangerous property. | S
+
+A24 | A speaker may accept this because mountain lions are predators and stalking fits their hunting behaviour. But the specific target “joggers” makes it context-dependent. | K
+
+A25 | A speaker may accept this because wild boars are known to charge when threatened. The generalisation relies on dangerous defensive behaviour. | S
+
+A26 | A speaker may accept this because scorpions are strongly associated with stinging people in outdoor settings. The camping context makes the generic plausible. | F
+
+A27 | A speaker may accept this because Komodo dragons are large dangerous predators. The sentence is accepted through striking danger and kind-level predation. | S
+
+A28 | A speaker may reject this somewhat because cassowary attacks on zoo visitors are rare and very specific. The sentence feels based on exceptional cases rather than a stable generic. | T
+
+A29 | A speaker may accept this because geese are widely known to chase or attack people in parks and sidewalks. The behaviour is familiar enough to support the generic. | F
+
+A30 | A speaker may accept this because fire ants commonly sting when their nests are disturbed. Children are plausible victims in outdoor contexts, so the generalisation sounds natural. | F
